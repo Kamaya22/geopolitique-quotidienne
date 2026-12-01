@@ -1,0 +1,205 @@
+{
+  "date": "2026-12-01",
+  "sujet_fr": "Budget 2027 : précipice constitutionnel du 17 décembre et grève nationale",
+  "sujet_monde": "Syrie post-Assad : entre reprise économique et réalité populaire fracturée",
+  "citations": [
+    {
+      "source_id": "cgt",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "opinion",
+      "url": null,
+      "titre": null,
+      "date_source": null
+    },
+    {
+      "source_id": "cfdt",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "opinion",
+      "url": null,
+      "titre": null,
+      "date_source": null
+    },
+    {
+      "source_id": "fo",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "opinion",
+      "url": null,
+      "titre": null,
+      "date_source": null
+    },
+    {
+      "source_id": "liberation",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "opinion",
+      "url": null,
+      "titre": null,
+      "date_source": "2026-12"
+    },
+    {
+      "source_id": "le-figaro",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "opinion",
+      "url": null,
+      "titre": null,
+      "date_source": "2026-12"
+    },
+    {
+      "source_id": "l-opinion",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "opinion",
+      "url": null,
+      "titre": null,
+      "date_source": "2026-12"
+    },
+    {
+      "source_id": "ifrap",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": null,
+      "titre": null,
+      "date_source": null
+    },
+    {
+      "source_id": "terra-nova",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": null,
+      "titre": null,
+      "date_source": "2026-12"
+    },
+    {
+      "source_id": "hcfp",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "fait",
+      "url": null,
+      "titre": null,
+      "date_source": null
+    },
+    {
+      "source_id": "club-des-juristes",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": "https://www.leclubdesjuristes.com/en-bref/budget-2027-le-premier-ministre-ecarte-le-recours-a-une-loi-speciale-16812/",
+      "titre": "Budget 2027 : le Premier ministre écarte le recours à une loi spéciale",
+      "date_source": "2026-11"
+    },
+    {
+      "source_id": "public-senat",
+      "sujet": "FR",
+      "emplacement": "pour-aller-plus-loin",
+      "role": "analyse",
+      "url": "https://www.publicsenat.fr/actualites/politique/budget-2027-calendrier-49-3-ordonnancesquelles-sont-les-echeances-a-venir-et-les-scenarios-possibles",
+      "titre": "Budget 2027 : calendrier, 49.3, ordonnances… quels scénarios ?",
+      "date_source": "2026-11"
+    },
+    {
+      "source_id": "club-des-juristes",
+      "sujet": "FR",
+      "emplacement": "pour-aller-plus-loin",
+      "role": "analyse",
+      "url": "https://www.leclubdesjuristes.com/en-bref/budget-2027-le-premier-ministre-ecarte-le-recours-a-une-loi-speciale-16812/",
+      "titre": "Budget 2027 : le Premier ministre écarte le recours à une loi spéciale",
+      "date_source": "2026-11"
+    },
+    {
+      "source_id": "nosparlementaires",
+      "sujet": "FR",
+      "emplacement": "pour-aller-plus-loin",
+      "role": "fait",
+      "url": "https://nosparlementaires.fr/actualites/budget-2027-calendrier-assemblee-cinq-semaines",
+      "titre": "Vote du budget 2027 : toutes les dates jusqu'au 17 décembre",
+      "date_source": "2026-11"
+    },
+    {
+      "source_id": "fmi",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "fait",
+      "url": null,
+      "titre": null,
+      "date_source": "2026-02"
+    },
+    {
+      "source_id": "banque-mondiale",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "fait",
+      "url": null,
+      "titre": "Syria shows steady signs of economic recovery",
+      "date_source": "2026"
+    },
+    {
+      "source_id": "bloomberg",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "fait",
+      "url": "https://www.bloomberg.com/news/articles/2026-02-12/syria-sees-economic-growth-doubling-to-near-10-after-trump-eased-sanctions",
+      "titre": "Syria Sees Economic Growth Doubling to Near 10% After Trump Eased Sanctions",
+      "date_source": "2026-02-12"
+    },
+    {
+      "source_id": "al-jazeera",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": "https://www.aljazeera.com/news/2026/8/25/syrias-economy-poised-for-improvement-after-us-sanctions-removal",
+      "titre": "Syria's economy poised for improvement after US sanctions removal",
+      "date_source": "2026-08-25"
+    },
+    {
+      "source_id": "wilson-center",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": "https://www.wilsoncenter.org/article/limits-sanctions-relief-syrias-reconstruction",
+      "titre": "The Limits of Sanctions Relief for Syria's Reconstruction",
+      "date_source": "2026"
+    },
+    {
+      "source_id": "carnegie-endowment",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": null,
+      "titre": null,
+      "date_source": null
+    },
+    {
+      "source_id": "al-jazeera",
+      "sujet": "Monde",
+      "emplacement": "pour-aller-plus-loin",
+      "role": "analyse",
+      "url": "https://www.aljazeera.com/news/2026/8/25/syrias-economy-poised-for-improvement-after-us-sanctions-removal",
+      "titre": "Syria's economy poised for improvement after US sanctions removal",
+      "date_source": "2026-08-25"
+    },
+    {
+      "source_id": "wilson-center",
+      "sujet": "Monde",
+      "emplacement": "pour-aller-plus-loin",
+      "role": "analyse",
+      "url": "https://www.wilsoncenter.org/article/limits-sanctions-relief-syrias-reconstruction",
+      "titre": "The Limits of Sanctions Relief for Syria's Reconstruction",
+      "date_source": "2026"
+    },
+    {
+      "source_id": "bloomberg",
+      "sujet": "Monde",
+      "emplacement": "pour-aller-plus-loin",
+      "role": "fait",
+      "url": "https://www.bloomberg.com/news/articles/2026-02-12/syria-sees-economic-growth-doubling-to-near-10-after-trump-eased-sanctions",
+      "titre": "Syria Sees Economic Growth Doubling to Near 10% After Trump Eased Sanctions",
+      "date_source": "2026-02-12"
+    }
+  ]
+}
