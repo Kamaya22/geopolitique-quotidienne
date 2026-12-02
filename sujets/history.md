@@ -172,3 +172,4 @@ Une ligne par édition, ajoutée automatiquement par l'agent :
 - 2026-11-29 — FR : L'ultimatum de Macron sur le budget européen 2028-2034 | Monde : Espagne 29N : la droite populiste aux portes du pouvoir
 - 2026-11-30 — FR : Sarkozy-Libye : le verdict de la cour d'appel | Monde : Kim Jong-un en Chine : Pékin reprend la main sur Pyongyang
 - 2026-12-01 — FR : Budget 2027 : le précipice constitutionnel du 17 décembre et la grève nationale du 1er décembre | Monde : Syrie post-Assad : entre reprise économique et réalité populaire fracturée
+- 2026-12-02 — FR : 2027 : l'impasse de la candidature unique à droite après le dîner Larcher | Monde : Ukraine : la frappe de Kyiv du 1er décembre et l'ébranlement diplomatique

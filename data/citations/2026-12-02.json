@@ -1,0 +1,151 @@
+{
+  "date": "2026-12-02",
+  "sujet_fr": "2027 : l'impasse de la candidature unique à droite",
+  "sujet_monde": "Ukraine : la frappe de Kyiv du 1er décembre",
+  "citations": [
+    {
+      "source_id": "ifop",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "fait",
+      "url": null,
+      "titre": "Sondage Ifop-Fiducial présidentielle 2027 (vague 30 nov. 2026)",
+      "date_source": "2026-11-30"
+    },
+    {
+      "source_id": "le-figaro",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "opinion",
+      "url": null,
+      "titre": null,
+      "date_source": null
+    },
+    {
+      "source_id": "liberation",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "opinion",
+      "url": null,
+      "titre": null,
+      "date_source": null
+    },
+    {
+      "source_id": "fondation-jean-jaures",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": null,
+      "titre": "Note sur la fragmentation du bipartisme français et les primaires",
+      "date_source": "2026-11"
+    },
+    {
+      "source_id": "institut-montaigne",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": null,
+      "titre": null,
+      "date_source": null
+    },
+    {
+      "source_id": "france-info",
+      "sujet": "FR",
+      "emplacement": "pour-aller-plus-loin",
+      "role": "fait",
+      "url": "https://www.franceinfo.fr/elections/a-ce-stade-les-divergences-demeurent-gerard-larcher-dresse-un-constat-d-echec-apres-le-diner-qu-il-a-organise-entre-les-candidats-du-centre-et-de-la-droite-a-la-presidentielle_8307084.html",
+      "titre": "Larcher dresse un constat d'échec après le dîner des candidats de la droite et du centre",
+      "date_source": "2026-11-30"
+    },
+    {
+      "source_id": "public-senat",
+      "sujet": "FR",
+      "emplacement": "pour-aller-plus-loin",
+      "role": "fait",
+      "url": "https://www.publicsenat.fr/actualites/politique/sondage-presidentielle-2027-un-second-tour-le-pen-melenchon-assure-la-droite-et-le-bloc-central-peine-a-remonter-lisnard-confirme-sa-percee",
+      "titre": "Sondage présidentielle 2027 : Lisnard confirme sa percée, Le Pen-Mélenchon au second tour assuré",
+      "date_source": "2026-12-01"
+    },
+    {
+      "source_id": "ifop",
+      "sujet": "FR",
+      "emplacement": "pour-aller-plus-loin",
+      "role": "fait",
+      "url": "https://www.publicsenat.fr/actualites/politique/sondage-presidentielle-2027-un-second-tour-le-pen-melenchon-assure-la-droite-et-le-bloc-central-peine-a-remonter-lisnard-confirme-sa-percee",
+      "titre": "Baromètre Ifop-Fiducial présidentielle 2027 — vague de fin novembre 2026",
+      "date_source": "2026-12-01"
+    },
+    {
+      "source_id": "france24",
+      "sujet": "FR",
+      "emplacement": "pour-aller-plus-loin",
+      "role": "fait",
+      "url": "https://www.france24.com/fr/france/20261117-equipes-attal-retailleau-lisnard-avancent-sur-une-primaire-droite-centre-sans-edouard-philippe-presidentielle-2027-election-candidats-lr-nouvelle-energie-renaissance",
+      "titre": "Équipes Attal, Retailleau, Lisnard avancent sur une primaire droite-centre sans Édouard Philippe",
+      "date_source": "2026-11-17"
+    },
+    {
+      "source_id": "al-jazeera",
+      "sujet": "Monde",
+      "emplacement": "pour-aller-plus-loin",
+      "role": "fait",
+      "url": "https://www.aljazeera.com/news/2026/12/1/russian-daytime-attacks-kill-four-people-in-ukraines-capital-kyiv",
+      "titre": "Russian daytime attacks kill six in Ukraine's Kyiv region",
+      "date_source": "2026-12-01"
+    },
+    {
+      "source_id": "nbc-news",
+      "sujet": "Monde",
+      "emplacement": "pour-aller-plus-loin",
+      "role": "fait",
+      "url": "https://www.nbcnews.com/world/ukraine/russia-fires-drones-ukraine-zelenskyy-warns-intense-attack-rcna612147",
+      "titre": "Russia kills 6 in Ukraine attack; UK summons Russian diplomat after embassy damaged",
+      "date_source": "2026-12-01"
+    },
+    {
+      "source_id": "rts",
+      "sujet": "Monde",
+      "emplacement": "pour-aller-plus-loin",
+      "role": "analyse",
+      "url": "https://www.rts.ch/info/monde/2026/article/ukraine-le-stock-de-missiles-patriot-est-presque-epuise-29328650.html",
+      "titre": "Ukraine : le stock de missiles Patriot est presque épuisé",
+      "date_source": "2026-11"
+    },
+    {
+      "source_id": "csis",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "fait",
+      "url": null,
+      "titre": "Analyse CSIS des réserves américaines de missiles Patriot (juillet 2026)",
+      "date_source": null
+    },
+    {
+      "source_id": "isw",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": null,
+      "titre": "Évaluation opérationnelle ISW sur les frappes de Kyiv du 1er décembre 2026",
+      "date_source": "2026-12-01"
+    },
+    {
+      "source_id": "rts",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": "https://www.rts.ch/info/monde/2026/article/ukraine-le-stock-de-missiles-patriot-est-presque-epuise-29328650.html",
+      "titre": "Ukraine : le stock de missiles Patriot est presque épuisé",
+      "date_source": "2026-11"
+    },
+    {
+      "source_id": "rusi",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": null,
+      "titre": "Analyse RUSI sur les déficits de production de défense antiaérienne en Occident",
+      "date_source": "2026-11"
+    }
+  ]
+}
