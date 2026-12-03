@@ -1,0 +1,205 @@
+{
+  "date": "2026-12-03",
+  "sujet_fr": "France sans budget : l'option dissolution",
+  "sujet_monde": "Turquie : l'arbitre indispensable entre OTAN et Kremlin",
+  "citations": [
+    {
+      "source_id": "lcp",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "fait",
+      "url": "https://lcp.fr/actualites/ce-ne-serait-pas-bon-pour-le-pays-emmanuel-macron-ecarte-l-hypothese-d-une-dissolution",
+      "titre": "« Ce ne serait pas bon pour le pays » : Emmanuel Macron écarte l'hypothèse d'une dissolution",
+      "date_source": "2026-12"
+    },
+    {
+      "source_id": "institut-montaigne",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": null,
+      "titre": null,
+      "date_source": null
+    },
+    {
+      "source_id": "le-figaro",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "opinion",
+      "url": null,
+      "titre": null,
+      "date_source": null
+    },
+    {
+      "source_id": "l-opinion",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "opinion",
+      "url": null,
+      "titre": null,
+      "date_source": null
+    },
+    {
+      "source_id": "liberation",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "opinion",
+      "url": null,
+      "titre": null,
+      "date_source": null
+    },
+    {
+      "source_id": "mediapart",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "opinion",
+      "url": null,
+      "titre": null,
+      "date_source": null
+    },
+    {
+      "source_id": "terra-nova",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": null,
+      "titre": null,
+      "date_source": null
+    },
+    {
+      "source_id": "club-des-juristes",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": null,
+      "titre": null,
+      "date_source": null
+    },
+    {
+      "source_id": "conseil-etat",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": null,
+      "titre": null,
+      "date_source": null
+    },
+    {
+      "source_id": "vie-publique",
+      "sujet": "FR",
+      "emplacement": "pour-aller-plus-loin",
+      "role": "fait",
+      "url": "https://www.vie-publique.fr/node/296434",
+      "titre": "Qu'est-ce qu'une loi de finances spéciale ?",
+      "date_source": "2024"
+    },
+    {
+      "source_id": "institut-montaigne",
+      "sujet": "FR",
+      "emplacement": "pour-aller-plus-loin",
+      "role": "analyse",
+      "url": "https://institutmontaigne.org/expressions/quelque-chose-de-special-apres-la-censure-ce-que-prevoit-la-constitution",
+      "titre": "Quelque chose de spécial après la censure : ce que prévoit la Constitution",
+      "date_source": "2025"
+    },
+    {
+      "source_id": "reuters",
+      "sujet": "FR",
+      "emplacement": "pour-aller-plus-loin",
+      "role": "analyse",
+      "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/08/27/explainer-how-france-s-2027-budget-battle-could-play-out",
+      "titre": "Explainer: How France's 2027 budget battle could play out",
+      "date_source": "2026-08-27"
+    },
+    {
+      "source_id": "csis",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": null,
+      "titre": "Strategic Ambiguity: Erdoğan's Turkey in a Multipolar World",
+      "date_source": "2025-12"
+    },
+    {
+      "source_id": "foreign-policy",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": null,
+      "titre": "Turkey Is NATO's Pivot Point Over Ukraine",
+      "date_source": "2022-11-29"
+    },
+    {
+      "source_id": "fdd",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "opinion",
+      "url": null,
+      "titre": "Turkey's Balancing Act in the Ukraine Conflict — Again",
+      "date_source": "2025-03"
+    },
+    {
+      "source_id": "le-grand-continent",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": null,
+      "titre": "De l'Ukraine à Gaza : la stratégie européenne d'Erdogan face à la présidence impériale de Trump",
+      "date_source": "2025-02-25"
+    },
+    {
+      "source_id": "institut-montaigne",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": null,
+      "titre": "Turkey: Walking a Tightrope between NATO, Russia and Ukraine",
+      "date_source": null
+    },
+    {
+      "source_id": "ecfr",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": null,
+      "titre": null,
+      "date_source": null
+    },
+    {
+      "source_id": "trt-world",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "opinion",
+      "url": null,
+      "titre": null,
+      "date_source": null
+    },
+    {
+      "source_id": "csis",
+      "sujet": "Monde",
+      "emplacement": "pour-aller-plus-loin",
+      "role": "analyse",
+      "url": "https://csis.org/analysis/strategic-ambiguity-erdogans-turkey-multipolar-world",
+      "titre": "Strategic Ambiguity: Erdoğan's Turkey in a Multipolar World",
+      "date_source": "2025-12"
+    },
+    {
+      "source_id": "le-grand-continent",
+      "sujet": "Monde",
+      "emplacement": "pour-aller-plus-loin",
+      "role": "analyse",
+      "url": "https://legrandcontinent.eu/fr/2025/02/25/de-lukraine-a-gaza-la-strategie-europeenne-derdogan-face-a-la-presidence-imperiale-de-trump/",
+      "titre": "De l'Ukraine à Gaza : la stratégie européenne d'Erdogan face à la présidence impériale de Trump",
+      "date_source": "2025-02-25"
+    },
+    {
+      "source_id": "al-jazeera",
+      "sujet": "Monde",
+      "emplacement": "pour-aller-plus-loin",
+      "role": "fait",
+      "url": "https://www.aljazeera.com/amp/news/2026/4/22/turkiye-making-efforts-to-revive-russia-ukraine-talks-says-erdogan",
+      "titre": "Turkiye making efforts to revive Russia-Ukraine talks, says Erdogan",
+      "date_source": "2026-04-22"
+    }
+  ]
+}
