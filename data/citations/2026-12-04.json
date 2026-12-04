@@ -1,0 +1,178 @@
+{
+  "date": "2026-12-04",
+  "sujet_fr": "L'hommage de Trappes et le débat sur le racisme en France",
+  "sujet_monde": "Israël : Eisenkot à deux jours de son échéance, le pari d'une coalition sans Netanyahu",
+  "citations": [
+    {
+      "source_id": "france-info",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "fait",
+      "url": "https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/l-hommage-national-aux-victimes-de-l-attentat-raciste-de-trappes-et-de-la-verriere-aura-lieu-le-4-decembre-aux-invalides_8303391.html",
+      "titre": "L'hommage national aux victimes de l'attentat raciste de Trappes et de La Verrière aura lieu le 4 décembre aux Invalides",
+      "date_source": "2026-12"
+    },
+    {
+      "source_id": "france24",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "fait",
+      "url": "https://www.france24.com/fr/france/20261203-attentat-de-trappes-les-victimes-refusent-que-le-rn-participe-à-l-hommage-national",
+      "titre": "Attentat de Trappes : les victimes refusent que le RN participe à l'hommage national",
+      "date_source": "2026-12-03"
+    },
+    {
+      "source_id": "ouest-france",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "fait",
+      "url": "https://www.ouest-france.fr/faits-divers/attentat/le-rn-na-pas-sa-place-a-lhommage-national-ce-vendredi-selon-des-victimes-de-lattentat-raciste-de-trappes-a5949b60-ef6e-11f1-abac-4b71c6510ef6",
+      "titre": "« Le RN n'a pas sa place à l'hommage national », ce vendredi, selon des victimes de l'attentat raciste de Trappes",
+      "date_source": "2026-12-04"
+    },
+    {
+      "source_id": "liberation",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "opinion",
+      "url": null,
+      "titre": null,
+      "date_source": null
+    },
+    {
+      "source_id": "le-monde",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": null,
+      "titre": null,
+      "date_source": null
+    },
+    {
+      "source_id": "le-figaro",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "opinion",
+      "url": null,
+      "titre": null,
+      "date_source": null
+    },
+    {
+      "source_id": "hrw",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": "https://www.hrw.org/fr/news/2026/07/13/le-nouveau-plan-antiracisme-francais-est-insuffisant",
+      "titre": "Le nouveau plan antiracisme français est insuffisant",
+      "date_source": "2026-07-13"
+    },
+    {
+      "source_id": "cncdh",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "fait",
+      "url": "https://www.cncdh.fr/sites/default/files/2026-06/CNCDH_Rapport%20racisme%202025.pdf",
+      "titre": "Rapport sur le racisme, l'antisémitisme et la xénophobie 2025",
+      "date_source": "2026-06"
+    },
+    {
+      "source_id": "cncdh",
+      "sujet": "FR",
+      "emplacement": "pour-aller-plus-loin",
+      "role": "fait",
+      "url": "https://www.cncdh.fr/sites/default/files/2026-06/CNCDH_Rapport%20racisme%202025.pdf",
+      "titre": "Rapport sur le racisme, l'antisémitisme et la xénophobie 2025",
+      "date_source": "2026-06"
+    },
+    {
+      "source_id": "hrw",
+      "sujet": "FR",
+      "emplacement": "pour-aller-plus-loin",
+      "role": "analyse",
+      "url": "https://www.hrw.org/fr/news/2026/07/13/le-nouveau-plan-antiracisme-francais-est-insuffisant",
+      "titre": "Le nouveau plan antiracisme français est insuffisant",
+      "date_source": "2026-07-13"
+    },
+    {
+      "source_id": "ouest-france",
+      "sujet": "FR",
+      "emplacement": "pour-aller-plus-loin",
+      "role": "fait",
+      "url": "https://www.ouest-france.fr/faits-divers/attentat/le-rn-na-pas-sa-place-a-lhommage-national-ce-vendredi-selon-des-victimes-de-lattentat-raciste-de-trappes-a5949b60-ef6e-11f1-abac-4b71c6510ef6",
+      "titre": "« Le RN n'a pas sa place à l'hommage national », ce vendredi, selon des victimes de l'attentat raciste de Trappes",
+      "date_source": "2026-12-04"
+    },
+    {
+      "source_id": "al-jazeera",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "fait",
+      "url": "https://www.aljazeera.com/news/2026/12/1/eisenkot-inks-deal-with-bennett-can-he-form-a-government-now",
+      "titre": "Eisenkot inks deal with Bennett: Can he form a government now?",
+      "date_source": "2026-12-01"
+    },
+    {
+      "source_id": "washington-post",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "fait",
+      "url": "https://www.washingtonpost.com/world/2026/12/02/israels-eisenkot-racing-stich-coalition-together-deadline-nears/",
+      "titre": "Israel's Eisenkot racing to stitch coalition together as deadline nears",
+      "date_source": "2026-12-02"
+    },
+    {
+      "source_id": "times-of-israel",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "fait",
+      "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-vows-to-end-hamas-rule-in-gaza-within-18-months-of-becoming-pm/",
+      "titre": "Eisenkot vows to end Hamas rule in Gaza within 18 months of becoming PM",
+      "date_source": "2026-10-15"
+    },
+    {
+      "source_id": "jerusalem-post",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "opinion",
+      "url": null,
+      "titre": null,
+      "date_source": null
+    },
+    {
+      "source_id": "fdd",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "opinion",
+      "url": "https://www.fdd.org/analysis/eisenkot-nears-government-formation-deadline-hamas-and-other-groups-violate-ceasefire-20-times-nov-6-24/",
+      "titre": "Eisenkot Nears Government Formation Deadline; Hamas and Other Groups Violate Ceasefire 20 Times Nov 6–24",
+      "date_source": "2026-11-24"
+    },
+    {
+      "source_id": "al-jazeera",
+      "sujet": "Monde",
+      "emplacement": "pour-aller-plus-loin",
+      "role": "fait",
+      "url": "https://www.aljazeera.com/news/2026/12/1/eisenkot-inks-deal-with-bennett-can-he-form-a-government-now",
+      "titre": "Eisenkot inks deal with Bennett: Can he form a government now?",
+      "date_source": "2026-12-01"
+    },
+    {
+      "source_id": "times-of-israel",
+      "sujet": "Monde",
+      "emplacement": "pour-aller-plus-loin",
+      "role": "fait",
+      "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-vows-to-end-hamas-rule-in-gaza-within-18-months-of-becoming-pm/",
+      "titre": "Eisenkot vows to end Hamas rule in Gaza within 18 months of becoming PM",
+      "date_source": "2026-10-15"
+    },
+    {
+      "source_id": "washington-post",
+      "sujet": "Monde",
+      "emplacement": "pour-aller-plus-loin",
+      "role": "analyse",
+      "url": "https://www.washingtonpost.com/world/2026/12/02/israels-eisenkot-racing-stich-coalition-together-deadline-nears/",
+      "titre": "Israel's Eisenkot racing to stitch coalition together as deadline nears",
+      "date_source": "2026-12-02"
+    }
+  ]
+}

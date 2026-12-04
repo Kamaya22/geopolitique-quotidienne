@@ -174,3 +174,4 @@ Une ligne par édition, ajoutée automatiquement par l'agent :
 - 2026-12-01 — FR : Budget 2027 : le précipice constitutionnel du 17 décembre et la grève nationale du 1er décembre | Monde : Syrie post-Assad : entre reprise économique et réalité populaire fracturée
 - 2026-12-02 — FR : 2027 : l'impasse de la candidature unique à droite après le dîner Larcher | Monde : Ukraine : la frappe de Kyiv du 1er décembre et l'ébranlement diplomatique
 - 2026-12-03 — FR : France sans budget : l'option dissolution face à l'impasse du 17 décembre | Monde : Turquie : l'arbitre indispensable entre OTAN et Kremlin
+- 2026-12-04 — FR : L'hommage de Trappes et le débat sur le racisme en France | Monde : Israël : Eisenkot à deux jours de son échéance, le pari d'une coalition sans Netanyahu
