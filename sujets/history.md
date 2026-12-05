@@ -175,3 +175,4 @@ Une ligne par édition, ajoutée automatiquement par l'agent :
 - 2026-12-02 — FR : 2027 : l'impasse de la candidature unique à droite après le dîner Larcher | Monde : Ukraine : la frappe de Kyiv du 1er décembre et l'ébranlement diplomatique
 - 2026-12-03 — FR : France sans budget : l'option dissolution face à l'impasse du 17 décembre | Monde : Turquie : l'arbitre indispensable entre OTAN et Kremlin
 - 2026-12-04 — FR : L'hommage de Trappes et le débat sur le racisme en France | Monde : Israël : Eisenkot à deux jours de son échéance, le pari d'une coalition sans Netanyahu
+- 2026-12-05 — FR : Guerre informationnelle russe : Paris convoqué à Moscou sur l'Ukraine | Monde : Iran-États-Unis : Trump renonce à tout accord, le détroit d'Ormuz sous tension maximale

@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-05",
+  "sujet_fr": "Guerre informationnelle russe : Paris convoqué à Moscou sur l'Ukraine",
+  "sujet_monde": "Iran-États-Unis : Trump renonce à tout accord, le détroit d'Ormuz sous tension maximale",
+  "citations": [
+    {
+      "source_id": "france-info",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "fait",
+      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/moscou-convoque-les-ambassadeurs-francais-et-britannique-apres-la-fuite-d-un-faux-document-selon-paris-et-londres_8313240.html",
+      "titre": "Moscou convoque les ambassadeurs français et britannique après la fuite d'un 'faux document' selon Paris et Londres",
+      "date_source": "2026-12-03"
+    },
+    {
+      "source_id": "france-info",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "fait",
+      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/on-a-retrace-l-itineraire-de-la-fausse-conversation-entre-emmanuel-macron-et-le-premier-ministre-britannique_8314863.html",
+      "titre": "On a retracé l'itinéraire de la fausse conversation entre Emmanuel Macron et le Premier ministre britannique",
+      "date_source": "2026-12-04"
+    },
+    {
+      "source_id": "france-info",
+      "sujet": "FR",
+      "emplacement": "pour-aller-plus-loin",
+      "role": "fait",
+      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/moscou-convoque-les-ambassadeurs-francais-et-britannique-apres-la-fuite-d-un-faux-document-selon-paris-et-londres_8313240.html",
+      "titre": "Moscou convoque les ambassadeurs français et britannique après la fuite d'un 'faux document' selon Paris et Londres",
+      "date_source": "2026-12-03"
+    },
+    {
+      "source_id": "france-info",
+      "sujet": "FR",
+      "emplacement": "pour-aller-plus-loin",
+      "role": "analyse",
+      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-la-russie-estime-qu-une-participation-europeenne-aux-pourparlers-serait-problematique-compte-tenu-du-pretendu-appel-entre-macron-et-burnham_8314365.html",
+      "titre": "La Russie estime qu'une participation européenne aux pourparlers serait 'problématique'",
+      "date_source": "2026-12-04"
+    },
+    {
+      "source_id": "rts",
+      "sujet": "FR",
+      "emplacement": "pour-aller-plus-loin",
+      "role": "analyse",
+      "url": "https://www.rts.ch/info/monde/2026/article/moscou-paris-et-londres-denoncent-une-desinformation-29438071.html",
+      "titre": "Moscou : Paris et Londres dénoncent une désinformation",
+      "date_source": "2026-12-03"
+    },
+    {
+      "source_id": "liberation",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "opinion",
+      "url": null,
+      "titre": null,
+      "date_source": "2026-12"
+    },
+    {
+      "source_id": "le-figaro",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "opinion",
+      "url": null,
+      "titre": null,
+      "date_source": "2026-12"
+    },
+    {
+      "source_id": "ifri",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": null,
+      "titre": null,
+      "date_source": "2026-12"
+    },
+    {
+      "source_id": "le-grand-continent",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": null,
+      "titre": null,
+      "date_source": "2026-12"
+    },
+    {
+      "source_id": "axios",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "fait",
+      "url": null,
+      "titre": "Trump a dit à ses conseillers qu'il voulait une capitulation, pas un accord",
+      "date_source": "2026-12"
+    },
+    {
+      "source_id": "wall-street-journal",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "fait",
+      "url": null,
+      "titre": "Analyse de données sur les exportations pétrolières iraniennes passant le blocus",
+      "date_source": "2026-12"
+    },
+    {
+      "source_id": "al-jazeera",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": "https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal",
+      "titre": "Iran threatens Gulf oil exports as Trump says he's not looking for a deal",
+      "date_source": "2026-12-02"
+    },
+    {
+      "source_id": "al-jazeera",
+      "sujet": "Monde",
+      "emplacement": "pour-aller-plus-loin",
+      "role": "fait",
+      "url": "https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal",
+      "titre": "Iran threatens Gulf oil exports as Trump says he's not looking for a deal",
+      "date_source": "2026-12-02"
+    },
+    {
+      "source_id": "cbs-news",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "fait",
+      "url": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-attacks-continue/",
+      "titre": "Iran claims more tankers hitting sea mines in Strait of Hormuz despite U.S. military protection",
+      "date_source": "2026-12-03"
+    },
+    {
+      "source_id": "cbs-news",
+      "sujet": "Monde",
+      "emplacement": "pour-aller-plus-loin",
+      "role": "fait",
+      "url": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-attacks-continue/",
+      "titre": "Iran claims more tankers hitting sea mines in Strait of Hormuz despite U.S. military protection",
+      "date_source": "2026-12-03"
+    },
+    {
+      "source_id": "cfr",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": "https://www.cfr.org/article/trump-calls-for-hormuz-coalition",
+      "titre": "Trump calls for Hormuz coalition",
+      "date_source": "2026-12"
+    },
+    {
+      "source_id": "cfr",
+      "sujet": "Monde",
+      "emplacement": "pour-aller-plus-loin",
+      "role": "analyse",
+      "url": "https://www.cfr.org/article/trump-calls-for-hormuz-coalition",
+      "titre": "Trump calls for Hormuz coalition",
+      "date_source": "2026-12"
+    },
+    {
+      "source_id": "brookings",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": null,
+      "titre": null,
+      "date_source": "2026-12"
+    },
+    {
+      "source_id": "rusi",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": null,
+      "titre": null,
+      "date_source": "2026-12"
+    },
+    {
+      "source_id": "fox-news",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "opinion",
+      "url": null,
+      "titre": null,
+      "date_source": "2026-12"
+    }
+  ]
+}
