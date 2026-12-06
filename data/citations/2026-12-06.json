@@ -1,0 +1,178 @@
+{
+  "date": "2026-12-06",
+  "sujet_fr": "Réparations de l'esclavage : premier vote à l'Assemblée nationale",
+  "sujet_monde": "Israël : l'heure de vérité pour Eisenkot",
+  "citations": [
+    {
+      "source_id": "assemblee-nationale",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "fait",
+      "url": "https://www.assemblee-nationale.fr/dyn/crSeanceRedirect/RUANR5L17S2026IDS30616",
+      "titre": "Séance du 3 décembre 2026 — vote proposition de loi réparations esclavage",
+      "date_source": "2026-12-03"
+    },
+    {
+      "source_id": "lcp",
+      "sujet": "FR",
+      "emplacement": "pour-aller-plus-loin",
+      "role": "fait",
+      "url": "https://lcp.fr/actualites/esclavage-l-assemblee-nationale-vote-a-l-unanimite-un-texte-visant-a-examiner-les",
+      "titre": "Esclavage : l'Assemblée nationale vote à l'unanimité un texte visant à examiner les conditions d'une réparation",
+      "date_source": "2026-12-03"
+    },
+    {
+      "source_id": "franceinfo",
+      "sujet": "FR",
+      "emplacement": "pour-aller-plus-loin",
+      "role": "fait",
+      "url": "https://la1ere.franceinfo.fr/un-premier-pas-vers-l-indemnisation-l-assemblee-nationale-approuve-des-comites-d-experts-sur-les-reparations-de-l-esclavage-malgre-les-debats-politiques-1764101.html",
+      "titre": "Un premier pas vers l'indemnisation ? L'Assemblée nationale approuve des comités d'experts sur les réparations de l'esclavage",
+      "date_source": "2026-12-03"
+    },
+    {
+      "source_id": "euronews",
+      "sujet": "FR",
+      "emplacement": "pour-aller-plus-loin",
+      "role": "fait",
+      "url": "https://fr.euronews.com/2026/05/28/la-france-sapprete-a-abroger-le-code-noir-une-loi-sur-lesclavage-jamais-abolie",
+      "titre": "La France s'apprête à abroger le Code Noir, une loi sur l'esclavage jamais abolie",
+      "date_source": "2026-05-28"
+    },
+    {
+      "source_id": "liberation",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": null,
+      "titre": null,
+      "date_source": "2026-12-03"
+    },
+    {
+      "source_id": "le-figaro",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "opinion",
+      "url": null,
+      "titre": null,
+      "date_source": "2026-12-03"
+    },
+    {
+      "source_id": "l-opinion",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "opinion",
+      "url": null,
+      "titre": null,
+      "date_source": "2026-12-03"
+    },
+    {
+      "source_id": "politis",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "opinion",
+      "url": null,
+      "titre": null,
+      "date_source": "2026-12-03"
+    },
+    {
+      "source_id": "new-york-times",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "fait",
+      "url": null,
+      "titre": "The Ransom — How Haiti paid France for freedom",
+      "date_source": "2022"
+    },
+    {
+      "source_id": "caricom",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "opinion",
+      "url": null,
+      "titre": null,
+      "date_source": "2026-12-04"
+    },
+    {
+      "source_id": "al-jazeera",
+      "sujet": "Monde",
+      "emplacement": "pour-aller-plus-loin",
+      "role": "fait",
+      "url": "https://www.aljazeera.com/news/2026/12/1/israels-eisenkot-reaches-coalition-deal-with-naftali-bennett-yair-lapid",
+      "titre": "Israel's Eisenkot reaches coalition deal with Naftali Bennett, Yair Lapid",
+      "date_source": "2026-12-01"
+    },
+    {
+      "source_id": "washington-post",
+      "sujet": "Monde",
+      "emplacement": "pour-aller-plus-loin",
+      "role": "analyse",
+      "url": "https://www.washingtonpost.com/world/2026/12/04/eisenkot-rebuffs-11th-hour-unity-government-push-by-netanyahu/",
+      "titre": "Eisenkot rebuffs 11th-hour unity government push by Netanyahu",
+      "date_source": "2026-12-04"
+    },
+    {
+      "source_id": "jerusalem-post",
+      "sujet": "Monde",
+      "emplacement": "pour-aller-plus-loin",
+      "role": "fait",
+      "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917198",
+      "titre": "Gadi Eisenkot expected to announce coalition on Sunday, with or without UTJ",
+      "date_source": "2026-12-05"
+    },
+    {
+      "source_id": "jerusalem-post",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "opinion",
+      "url": null,
+      "titre": null,
+      "date_source": "2026-12-05"
+    },
+    {
+      "source_id": "al-jazeera",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "fait",
+      "url": null,
+      "titre": null,
+      "date_source": "2026-12-01"
+    },
+    {
+      "source_id": "haaretz",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "opinion",
+      "url": null,
+      "titre": null,
+      "date_source": "2026-12-05"
+    },
+    {
+      "source_id": "washington-post",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": null,
+      "titre": null,
+      "date_source": "2026-12-05"
+    },
+    {
+      "source_id": "fdd",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "opinion",
+      "url": null,
+      "titre": null,
+      "date_source": "2026-12-05"
+    },
+    {
+      "source_id": "international-crisis-group",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": null,
+      "titre": null,
+      "date_source": "2026-12"
+    }
+  ]
+}

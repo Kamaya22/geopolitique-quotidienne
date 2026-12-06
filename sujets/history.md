@@ -176,3 +176,4 @@ Une ligne par édition, ajoutée automatiquement par l'agent :
 - 2026-12-03 — FR : France sans budget : l'option dissolution face à l'impasse du 17 décembre | Monde : Turquie : l'arbitre indispensable entre OTAN et Kremlin
 - 2026-12-04 — FR : L'hommage de Trappes et le débat sur le racisme en France | Monde : Israël : Eisenkot à deux jours de son échéance, le pari d'une coalition sans Netanyahu
 - 2026-12-05 — FR : Guerre informationnelle russe : Paris convoqué à Moscou sur l'Ukraine | Monde : Iran-États-Unis : Trump renonce à tout accord, le détroit d'Ormuz sous tension maximale
+- 2026-12-06 — FR : Réparations de l'esclavage : premier vote à l'Assemblée nationale | Monde : Israël : l'heure de vérité pour Eisenkot
