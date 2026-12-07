@@ -1,0 +1,160 @@
+{
+  "date": "2026-12-07",
+  "sujet_fr": "La dissuasion avancée de Macron : Pays-Bas et Danemark rejoignent l'initiative",
+  "sujet_monde": "Jensen Huang au Sénat : la guerre des puces et la contrebande vers la Chine",
+  "citations": [
+    {
+      "source_id": "elysee",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "fait",
+      "url": "https://www.elysee.fr/emmanuel-macron/2026/12/03/declaration-conjointe-sur-le-renforcement-de-la-cooperation-franco-danoise-en-matiere-de-dissuasion-avancee",
+      "titre": "Déclaration conjointe sur le renforcement de la coopération franco-danoise en matière de dissuasion avancée",
+      "date_source": "2026-12-03"
+    },
+    {
+      "source_id": "ministere-armees",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "fait",
+      "url": "https://www.defense.gouv.fr/dgris/politique-defense/dissuasion-nucleaire-doctrine-evolutions",
+      "titre": "Dissuasion nucléaire : doctrine et évolutions",
+      "date_source": null
+    },
+    {
+      "source_id": "ifri",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": "https://www.ifri.org/sites/default/files/2026-04/ifri_fayet_dissuasion_nucleaire_francaise_2026.pdf",
+      "titre": "La dissuasion nucléaire française à l'épreuve d'un nouvel ordre européen",
+      "date_source": "2026-04"
+    },
+    {
+      "source_id": "ifri",
+      "sujet": "FR",
+      "emplacement": "pour-aller-plus-loin",
+      "role": "analyse",
+      "url": "https://www.ifri.org/sites/default/files/2026-04/ifri_fayet_dissuasion_nucleaire_francaise_2026.pdf",
+      "titre": "La dissuasion nucléaire française à l'épreuve d'un nouvel ordre européen",
+      "date_source": "2026-04"
+    },
+    {
+      "source_id": "le-rubicon",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": "https://lerubicon.org/une-europeanisation-sans-garanties-les-limites-de-la-dissuasion-avancee-francaise/",
+      "titre": "Une européanisation sans garanties : les limites de la dissuasion avancée française",
+      "date_source": null
+    },
+    {
+      "source_id": "senat-france",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": "https://www.senat.fr/rap/r25-950/r25-950_mono.html",
+      "titre": "Rapport d'information sur la dissuasion avancée",
+      "date_source": "2026-09"
+    },
+    {
+      "source_id": "senat-france",
+      "sujet": "FR",
+      "emplacement": "pour-aller-plus-loin",
+      "role": "analyse",
+      "url": "https://www.senat.fr/rap/r25-950/r25-950_mono.html",
+      "titre": "Rapport d'information sur la dissuasion avancée",
+      "date_source": "2026-09"
+    },
+    {
+      "source_id": "opex360",
+      "sujet": "FR",
+      "emplacement": "pour-aller-plus-loin",
+      "role": "fait",
+      "url": "https://www.opex360.com/2026/12/03/au-titre-de-la-dissuasion-avancee-les-pays-bas-et-le-danemark-renforcent-leur-cooperation-militaire-avec-la-france/",
+      "titre": "Au titre de la dissuasion avancée, les Pays-Bas et le Danemark renforcent leur coopération militaire avec la France",
+      "date_source": "2026-12-03"
+    },
+    {
+      "source_id": "npr",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "fait",
+      "url": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony",
+      "titre": "Four takeaways from Nvidia CEO Jensen Huang's Senate testimony",
+      "date_source": "2026-12-03"
+    },
+    {
+      "source_id": "npr",
+      "sujet": "Monde",
+      "emplacement": "pour-aller-plus-loin",
+      "role": "fait",
+      "url": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony",
+      "titre": "Four takeaways from Nvidia CEO Jensen Huang's Senate testimony",
+      "date_source": "2026-12-03"
+    },
+    {
+      "source_id": "cfr",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": "https://www.cfr.org/articles/after-jensen-huangs-testimony-can-washington-stop-ai-chip-smuggling",
+      "titre": "After Jensen Huang's Testimony, Can Washington Stop AI Chip Smuggling?",
+      "date_source": "2026-12"
+    },
+    {
+      "source_id": "cfr",
+      "sujet": "Monde",
+      "emplacement": "pour-aller-plus-loin",
+      "role": "analyse",
+      "url": "https://www.cfr.org/articles/after-jensen-huangs-testimony-can-washington-stop-ai-chip-smuggling",
+      "titre": "After Jensen Huang's Testimony, Can Washington Stop AI Chip Smuggling?",
+      "date_source": "2026-12"
+    },
+    {
+      "source_id": "atlantic-council",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": "https://www.atlanticcouncil.org/dispatches/beyond-the-spy-scandal-what-the-nvidia-megaspeed-case-reveals-about-export-controls/",
+      "titre": "Beyond the spy scandal: What the Nvidia–Megaspeed case reveals about export controls",
+      "date_source": "2026-11"
+    },
+    {
+      "source_id": "atlantic-council",
+      "sujet": "Monde",
+      "emplacement": "pour-aller-plus-loin",
+      "role": "analyse",
+      "url": "https://www.atlanticcouncil.org/dispatches/beyond-the-spy-scandal-what-the-nvidia-megaspeed-case-reveals-about-export-controls/",
+      "titre": "Beyond the spy scandal: What the Nvidia–Megaspeed case reveals about export controls",
+      "date_source": "2026-11"
+    },
+    {
+      "source_id": "csis",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": "https://www.csis.org/blogs/perspectives-innovation/export-controls-national-security-tool-or-industrial-policy-lever",
+      "titre": "Export Controls: National Security Tool or Industrial Policy Lever?",
+      "date_source": null
+    },
+    {
+      "source_id": "scmp",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": "https://www.scmp.com/tech/tech-war/article/3374770/china-question-nvidia-crisis-and-new-us-chip-curbs-split-washington-and-silicon-valley",
+      "titre": "China question: Nvidia crisis and new US chip curbs split Washington and Silicon Valley",
+      "date_source": null
+    },
+    {
+      "source_id": "fortune",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "fait",
+      "url": "https://fortune.com/2026/11/16/new-commerce-rule-nvidia-chip-singapore-malaysia-china/",
+      "titre": "The Nvidia scandal fuels tougher China chip rules as Commerce targets Singapore and Malaysia",
+      "date_source": "2026-11-16"
+    }
+  ]
+}
