@@ -178,3 +178,4 @@ Une ligne par édition, ajoutée automatiquement par l'agent :
 - 2026-12-05 — FR : Guerre informationnelle russe : Paris convoqué à Moscou sur l'Ukraine | Monde : Iran-États-Unis : Trump renonce à tout accord, le détroit d'Ormuz sous tension maximale
 - 2026-12-06 — FR : Réparations de l'esclavage : premier vote à l'Assemblée nationale | Monde : Israël : l'heure de vérité pour Eisenkot
 - 2026-12-07 — FR : La dissuasion avancée de Macron : Pays-Bas et Danemark rejoignent l'initiative | Monde : Jensen Huang au Sénat : la guerre des puces et la contrebande vers la Chine
+- 2026-12-08 — FR : Le nouveau programme nucléaire français : Macron annonce quatorze EPR2 au CPN | Monde : Gaza : la Force internationale de stabilisation s'apprête à se déployer
