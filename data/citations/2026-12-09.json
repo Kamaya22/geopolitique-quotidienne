@@ -1,0 +1,223 @@
+{
+  "date": "2026-12-09",
+  "sujet_fr": "Budget 2027 : le gouvernement Lecornu dans le piège du 49.3",
+  "sujet_monde": "Accord nucléaire civil États-Unis-Arabie saoudite : le Sénat valide, la prolifération s'inquiète",
+  "citations": [
+    {
+      "source_id": "assemblee-nationale",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "fait",
+      "url": "https://www.assemblee-nationale.fr/dyn/docs/PRJLANR5L17B3211.raw",
+      "titre": "PLFSS 2027 — première partie",
+      "date_source": "2026-12"
+    },
+    {
+      "source_id": "franceinfo",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "fait",
+      "url": "https://www.franceinfo.fr/politique/gouvernement-de-sebastien-lecornu/budget-2027-si-personne-au-parlement-ne-veut-prendre-sa-responsabilite-s-il-faut-que-je-la-prenne-je-la-prendrai-avertit-sebastien-lecornu_8318526.html",
+      "titre": "Budget 2027 : Lecornu avertit qu'il prendra sa responsabilité si personne au Parlement ne le fait",
+      "date_source": "2026-12-08"
+    },
+    {
+      "source_id": "franceinfo",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "fait",
+      "url": "https://www.franceinfo.fr/economie/budget/direct-budget-le-plfss-fait-son-retour-a-l-assemblee-nationale-ou-sebastien-lecornu-pourrait-avoir-recours-au-49-3-pour-faire-adopter-le-texte_8319456.html",
+      "titre": "Budget 2027 : Philippe Ballard (RN) déclare que son groupe ne déposera pas de motion de censure",
+      "date_source": "2026-12-08"
+    },
+    {
+      "source_id": "lcp",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "fait",
+      "url": "https://lcp.fr/actualites/budget-2027-sebastien-lecornu-declenche-un-premier-493-sur-le-budget-de-la-securite",
+      "titre": "Budget 2027 : Sébastien Lecornu déclenche un premier 49.3 sur le budget de la Sécurité sociale",
+      "date_source": "2026-12-08"
+    },
+    {
+      "source_id": "les-echos",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": null,
+      "titre": null,
+      "date_source": "2026-12"
+    },
+    {
+      "source_id": "liberation",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "opinion",
+      "url": null,
+      "titre": null,
+      "date_source": "2026-12"
+    },
+    {
+      "source_id": "institut-montaigne",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": null,
+      "titre": null,
+      "date_source": "2026"
+    },
+    {
+      "source_id": "terra-nova",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": null,
+      "titre": null,
+      "date_source": "2026"
+    },
+    {
+      "source_id": "franceinfo",
+      "sujet": "FR",
+      "emplacement": "pour-aller-plus-loin",
+      "role": "analyse",
+      "url": "https://www.franceinfo.fr/economie/budget/comment-sebastien-lecornu-espere-echapper-a-la-censure-sur-le-budget-grace-a-la-mansuetude-du-rn_8318007.html",
+      "titre": "Comment Sébastien Lecornu espère échapper à la censure sur le budget grâce à la mansuétude du RN",
+      "date_source": "2026-12-08"
+    },
+    {
+      "source_id": "lcp",
+      "sujet": "FR",
+      "emplacement": "pour-aller-plus-loin",
+      "role": "fait",
+      "url": "https://lcp.fr/actualites/budget-2027-sebastien-lecornu-declenche-un-premier-493-sur-le-budget-de-la-securite",
+      "titre": "Budget 2027 : Sébastien Lecornu déclenche un premier 49.3 sur le budget de la Sécurité sociale",
+      "date_source": "2026-12-08"
+    },
+    {
+      "source_id": "vie-publique",
+      "sujet": "FR",
+      "emplacement": "pour-aller-plus-loin",
+      "role": "fait",
+      "url": "https://www.vie-publique.fr/fiches/19497-article-493-de-la-constitution-definition-et-limites",
+      "titre": "L'article 49.3 : mode d'emploi",
+      "date_source": null
+    },
+    {
+      "source_id": "washington-post",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "fait",
+      "url": "https://www.washingtonpost.com/business/2026/12/08/saudi-nuclear-deal-senate-vote-trump/3e1b700a-f33b-11f1-86fa-1c77a3d526b5_story.html",
+      "titre": "Senate turns away effort to reject Trump's nuclear deal with Saudi Arabia",
+      "date_source": "2026-12-08"
+    },
+    {
+      "source_id": "nbc-news",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "fait",
+      "url": "https://www.nbcnews.com/politics/congress/senate-rejects-effort-block-trump-saudi-arabia-nuclear-deal-rcna613616",
+      "titre": "Senate rejects effort to block Trump's Saudi Arabia nuclear deal",
+      "date_source": "2026-12-08"
+    },
+    {
+      "source_id": "aiea",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "fait",
+      "url": null,
+      "titre": "Déclaration de Rafael Grossi sur les garanties de l'accord bilatéral",
+      "date_source": "2026-09"
+    },
+    {
+      "source_id": "arms-control-association",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": "https://www.armscontrol.org/issue-briefs/2026-09/nonproliferation-risks-us-saudi-nuclear-cooperation-agreement",
+      "titre": "Nonproliferation Risks of the U.S.-Saudi Nuclear Cooperation Agreement",
+      "date_source": "2026-09"
+    },
+    {
+      "source_id": "stimson-center",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": "https://www.stimson.org/2026/nuclear-disruption-the-us-saudi-123-agreement-and-the-future-of-nuclear-cooperation-in-the-middle-east/",
+      "titre": "Nuclear Disruption: The US-Saudi 123 Agreement and the Future of Nuclear Cooperation in the Middle East",
+      "date_source": "2026"
+    },
+    {
+      "source_id": "brookings",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": "https://www.brookings.edu/articles/approving-the-us-saudi-nuclear-deal-while-reducing-proliferation-risks/",
+      "titre": "Approving the US-Saudi nuclear deal while reducing proliferation risks",
+      "date_source": "2026"
+    },
+    {
+      "source_id": "fdd",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "opinion",
+      "url": "https://www.fdd.org/analysis/policy-briefs/2026/09/04/saudi-nuclear-deal-raises-concern-over-diluted-u-s-nonproliferation-standards/",
+      "titre": "Saudi Nuclear Deal Raises Concern Over Diluted U.S. Nonproliferation Standards",
+      "date_source": "2026-09-04"
+    },
+    {
+      "source_id": "atlantic-council",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": "https://www.atlanticcouncil.org/content-series/fastthinking/what-to-know-about-the-new-us-saudi-nuclear-deal/",
+      "titre": "What to know about the new US-Saudi nuclear deal",
+      "date_source": "2026"
+    },
+    {
+      "source_id": "asharq-al-awsat",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "opinion",
+      "url": null,
+      "titre": null,
+      "date_source": "2026"
+    },
+    {
+      "source_id": "bulletin-atomic-scientists",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": "https://thebulletin.org/?p=132880",
+      "titre": "Trump administration signs a nuclear deal with Saudi Arabia—and risks a Middle East arms race",
+      "date_source": "2026"
+    },
+    {
+      "source_id": "washington-post",
+      "sujet": "Monde",
+      "emplacement": "pour-aller-plus-loin",
+      "role": "fait",
+      "url": "https://www.washingtonpost.com/business/2026/12/08/saudi-nuclear-deal-senate-vote-trump/3e1b700a-f33b-11f1-86fa-1c77a3d526b5_story.html",
+      "titre": "Senate turns away effort to reject Trump's nuclear deal with Saudi Arabia",
+      "date_source": "2026-12-08"
+    },
+    {
+      "source_id": "stimson-center",
+      "sujet": "Monde",
+      "emplacement": "pour-aller-plus-loin",
+      "role": "analyse",
+      "url": "https://www.stimson.org/2026/nuclear-disruption-the-us-saudi-123-agreement-and-the-future-of-nuclear-cooperation-in-the-middle-east/",
+      "titre": "Nuclear Disruption: The US-Saudi 123 Agreement and the Future of Nuclear Cooperation in the Middle East",
+      "date_source": "2026"
+    },
+    {
+      "source_id": "arms-control-association",
+      "sujet": "Monde",
+      "emplacement": "pour-aller-plus-loin",
+      "role": "analyse",
+      "url": "https://www.armscontrol.org/issue-briefs/2026-09/nonproliferation-risks-us-saudi-nuclear-cooperation-agreement",
+      "titre": "Nonproliferation Risks of the U.S.-Saudi Nuclear Cooperation Agreement",
+      "date_source": "2026-09"
+    }
+  ]
+}
