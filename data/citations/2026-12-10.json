@@ -1,0 +1,160 @@
+{
+  "date": "2026-12-10",
+  "sujet_fr": "Marine Le Pen et la présidentielle 2027 dans le brouillard judiciaire",
+  "sujet_monde": "Turquie : le pari du F-35 contre le S-400 reconfigure l'OTAN",
+  "citations": [
+    {
+      "source_id": "club-des-juristes",
+      "sujet": "FR",
+      "emplacement": "pour-aller-plus-loin",
+      "role": "analyse",
+      "url": "https://www.leclubdesjuristes.com/justice/affaire-des-assistants-parlementaires-du-fn-coup-darret-a-la-candidature-de-marine-le-pen-16827/",
+      "titre": "Marine Le Pen condamnée en appel : ce qu'il faut retenir de la décision de justice",
+      "date_source": "2026-07-07"
+    },
+    {
+      "source_id": "lcp",
+      "sujet": "FR",
+      "emplacement": "pour-aller-plus-loin",
+      "role": "analyse",
+      "url": "https://lcp.fr/actualites/pourvoi-de-marine-le-pen-la-cour-de-cassation-pourrait-etre-en-mesure-de-se-prononcer",
+      "titre": "Pourvoi de Marine Le Pen : la Cour de cassation « pourrait être en mesure » de se prononcer",
+      "date_source": "2026-07"
+    },
+    {
+      "source_id": "public-senat",
+      "sujet": "FR",
+      "emplacement": "pour-aller-plus-loin",
+      "role": "analyse",
+      "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-le-debat-sur-lineligibilite-de-marine-le-pen-relance",
+      "titre": "Présidentielle 2027 : le débat sur l'inéligibilité de Marine Le Pen relancé",
+      "date_source": "2026-12"
+    },
+    {
+      "source_id": "public-senat",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "fait",
+      "url": null,
+      "titre": null,
+      "date_source": null
+    },
+    {
+      "source_id": "lcp",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": null,
+      "titre": null,
+      "date_source": null
+    },
+    {
+      "source_id": "france24",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "fait",
+      "url": "https://www.france24.com/fr/france/20261209-france-pr%C3%A9sidentielle-2027-macron-a-demand%C3%A9-nu%C3%B1ez-nouvelles-consultations-sur-dates-%C3%A9lection",
+      "titre": "Présidentielle 2027 : Macron a demandé à Nuñez de « nouvelles consultations » sur les dates de l'élection",
+      "date_source": "2026-12-09"
+    },
+    {
+      "source_id": "euronews",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "fait",
+      "url": "https://fr.euronews.com/2026/07/07/la-gauche-francaise-juge-la-condamnation-de-marine-le-pen-incompatible-avec-une-candidatur",
+      "titre": "La gauche française juge la condamnation de Marine Le Pen incompatible avec une candidature",
+      "date_source": "2026-07-07"
+    },
+    {
+      "source_id": "liberation",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "opinion",
+      "url": null,
+      "titre": null,
+      "date_source": null
+    },
+    {
+      "source_id": "club-des-juristes",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": null,
+      "titre": null,
+      "date_source": null
+    },
+    {
+      "source_id": "franceinfo",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "fait",
+      "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/marine-le-pen-est-elle-vraiment-ineligible-a-l-election-presidentielle-comme-l-affirme-un-magistrat-honoraire-de-la-cour-de-cassation_8257378.html",
+      "titre": "Marine Le Pen est-elle vraiment inéligible à l'élection présidentielle ?",
+      "date_source": null
+    },
+    {
+      "source_id": "al-jazeera",
+      "sujet": "Monde",
+      "emplacement": "pour-aller-plus-loin",
+      "role": "fait",
+      "url": "https://www.aljazeera.com/news/2026/12/1/trump-says-turkiye-will-give-up-russian-defense-system-and-get-f-35s",
+      "titre": "Trump says Türkiye will give up Russian defence systems and get F-35s",
+      "date_source": "2026-12-01"
+    },
+    {
+      "source_id": "chatham-house",
+      "sujet": "Monde",
+      "emplacement": "pour-aller-plus-loin",
+      "role": "analyse",
+      "url": "https://www.chathamhouse.org/2026/07/turkeys-s-400-saga-shows-hard-realities-defence-procurement",
+      "titre": "Turkey's S-400 saga shows the hard realities of defence procurement",
+      "date_source": "2026-07"
+    },
+    {
+      "source_id": "times-of-israel",
+      "sujet": "Monde",
+      "emplacement": "pour-aller-plus-loin",
+      "role": "fait",
+      "url": "https://www.timesofisrael.com/trump-says-turkey-agreed-to-scrap-russian-s-400s-paving-way-for-f-35-deal/",
+      "titre": "Trump says Turkey agreed to scrap Russian S-400s, paving way for F-35 deal",
+      "date_source": "2026-12-01"
+    },
+    {
+      "source_id": "al-jazeera",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "fait",
+      "url": null,
+      "titre": null,
+      "date_source": null
+    },
+    {
+      "source_id": "chatham-house",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": null,
+      "titre": null,
+      "date_source": null
+    },
+    {
+      "source_id": "ecfr",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": null,
+      "titre": null,
+      "date_source": null
+    },
+    {
+      "source_id": "times-of-israel",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "fait",
+      "url": null,
+      "titre": null,
+      "date_source": null
+    }
+  ]
+}
