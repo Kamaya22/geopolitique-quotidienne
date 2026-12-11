@@ -1,0 +1,241 @@
+{
+  "date": "2026-12-11",
+  "sujet_fr": "Le RN arbitre de la Ve République : survie du gouvernement Lecornu sur le fil",
+  "sujet_monde": "La conférence annuelle de Poutine : nucléaire, Donbas et défi à l'Occident",
+  "citations": [
+    {
+      "source_id": "franceinfo",
+      "sujet": "FR",
+      "emplacement": "pour-aller-plus-loin",
+      "role": "fait",
+      "url": "https://www.franceinfo.fr/economie/budget/motion-de-censure-le-rn-epargne-sebastien-lecornu-mais-garde-l-abattement-fiscal-des-retraites-dans-son-viseur_8323248.html",
+      "titre": "Motion de censure : le RN épargne Sébastien Lecornu mais garde l'abattement fiscal des retraités dans son viseur",
+      "date_source": "2026-12-11"
+    },
+    {
+      "source_id": "euronews",
+      "sujet": "FR",
+      "emplacement": "pour-aller-plus-loin",
+      "role": "fait",
+      "url": "https://fr.euronews.com/2026/12/10/budget-2027-le-senat-adopte-le-projet-de-loi-de-finances-mais-le-bras-de-fer-politique-se-",
+      "titre": "Budget 2027 : le Sénat adopte le projet de loi de finances, mais le bras de fer politique se poursuit",
+      "date_source": "2026-12-10"
+    },
+    {
+      "source_id": "public-senat",
+      "sujet": "FR",
+      "emplacement": "pour-aller-plus-loin",
+      "role": "analyse",
+      "url": "https://www.publicsenat.fr/actualites/politique/derriere-le-chantage-a-la-censure-un-exercice-dequilibriste-complique-pour-marine-le-pen",
+      "titre": "Derrière le chantage à la censure, un exercice d'équilibriste compliqué pour Marine Le Pen",
+      "date_source": null
+    },
+    {
+      "source_id": "franceinfo",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "fait",
+      "url": "https://www.franceinfo.fr/economie/budget/le-rn-votera-contre-le-budget-mais-ne-fera-pas-le-choix-du-desordre-declare-jordan-bardella-au-20-heures-de-france-2_8318922.html",
+      "titre": "Le RN votera contre le budget mais \"ne fera pas le choix du désordre\", déclare Jordan Bardella au \"20 Heures\" de France 2",
+      "date_source": "2026-12-07"
+    },
+    {
+      "source_id": "euronews",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "fait",
+      "url": null,
+      "titre": null,
+      "date_source": null
+    },
+    {
+      "source_id": "bfmtv",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "fait",
+      "url": null,
+      "titre": null,
+      "date_source": null
+    },
+    {
+      "source_id": "le-club-des-juristes",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": null,
+      "titre": null,
+      "date_source": null
+    },
+    {
+      "source_id": "liberation",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "opinion",
+      "url": null,
+      "titre": null,
+      "date_source": null
+    },
+    {
+      "source_id": "mediapart",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "opinion",
+      "url": null,
+      "titre": null,
+      "date_source": null
+    },
+    {
+      "source_id": "franceinfo",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "fait",
+      "url": null,
+      "titre": null,
+      "date_source": null
+    },
+    {
+      "source_id": "le-monde",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "fait",
+      "url": null,
+      "titre": null,
+      "date_source": null
+    },
+    {
+      "source_id": "le-figaro",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "opinion",
+      "url": null,
+      "titre": null,
+      "date_source": null
+    },
+    {
+      "source_id": "l-opinion",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "opinion",
+      "url": null,
+      "titre": null,
+      "date_source": null
+    },
+    {
+      "source_id": "terra-nova",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": null,
+      "titre": null,
+      "date_source": null
+    },
+    {
+      "source_id": "fondation-jean-jaures",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": null,
+      "titre": null,
+      "date_source": null
+    },
+    {
+      "source_id": "nbc-news",
+      "sujet": "Monde",
+      "emplacement": "pour-aller-plus-loin",
+      "role": "fait",
+      "url": "https://www.nbcnews.com/world/russia/russia-putin-direct-line-press-conference-ukraine-war-kremlin-rcna613650",
+      "titre": "Putin boasts of nuclear might and Ukraine advances at annual news conference",
+      "date_source": "2026-12-10"
+    },
+    {
+      "source_id": "la-libre",
+      "sujet": "Monde",
+      "emplacement": "pour-aller-plus-loin",
+      "role": "fait",
+      "url": "https://www.lalibre.be/international/europe/guerre-ukraine-russie/2026/12/10/la-russie-dispose-dun-arsenal-nucleaire-plusieurs-fois-superieur-a-celui-de-lotan-la-conference-annuelle-de-poutine-a-debute-IZDLWKCNE5AVXN6IZRYYLJ75IA/",
+      "titre": "\"La Russie dispose d'un arsenal nucléaire plusieurs fois supérieur à celui de l'OTAN\" : la conférence annuelle de Poutine a débuté",
+      "date_source": "2026-12-10"
+    },
+    {
+      "source_id": "ouest-france",
+      "sujet": "Monde",
+      "emplacement": "pour-aller-plus-loin",
+      "role": "fait",
+      "url": "https://www.ouest-france.fr/europe/russie/vladimir-poutine/guerre-en-ukraine-presidentielle-francaise-tensions-avec-leurope-ce-quil-faut-retenir-de-la-conference-de-presse-de-vladimir-poutine-9c4b26ac-f47b-11f1-9da8-b471bf7a4477",
+      "titre": "Guerre en Ukraine, présidentielle française, tensions avec l'Europe… Ce qu'il faut retenir de la conférence de presse de Vladimir Poutine",
+      "date_source": "2026-12-10"
+    },
+    {
+      "source_id": "nbc-news",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "fait",
+      "url": null,
+      "titre": null,
+      "date_source": null
+    },
+    {
+      "source_id": "sipri",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": null,
+      "titre": null,
+      "date_source": null
+    },
+    {
+      "source_id": "iiss",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": null,
+      "titre": null,
+      "date_source": null
+    },
+    {
+      "source_id": "ecfr",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": null,
+      "titre": null,
+      "date_source": null
+    },
+    {
+      "source_id": "arms-control-association",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": null,
+      "titre": null,
+      "date_source": null
+    },
+    {
+      "source_id": "kyiv-independent",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "opinion",
+      "url": null,
+      "titre": null,
+      "date_source": null
+    },
+    {
+      "source_id": "meduza",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": null,
+      "titre": null,
+      "date_source": null
+    },
+    {
+      "source_id": "ouest-france",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "fait",
+      "url": null,
+      "titre": null,
+      "date_source": null
+    }
+  ]
+}
