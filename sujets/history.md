@@ -182,3 +182,4 @@ Une ligne par édition, ajoutée automatiquement par l'agent :
 - 2026-12-09 — FR : Budget 2027 : le gouvernement Lecornu dans le piège du 49.3 | Monde : Accord nucléaire civil États-Unis-Arabie saoudite : le Sénat valide, la prolifération s'inquiète
 - 2026-12-10 — FR : Marine Le Pen et la présidentielle 2027 dans le brouillard judiciaire | Monde : Turquie : le pari du F-35 contre le S-400 reconfigure l'OTAN
 - 2026-12-11 — FR : Le RN arbitre de la Ve République : survie du gouvernement Lecornu sur le fil | Monde : La conférence annuelle de Poutine : nucléaire, Donbas et défi à l'Occident
+- 2026-12-12 — FR : Mayotte deux ans après Chido : reconstruction en panne face à 2027 | Monde : Le Japon déploie ses missiles en Hokkaido et la rupture du pacifisme nippon

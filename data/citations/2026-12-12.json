@@ -1,0 +1,142 @@
+{
+  "date": "2026-12-12",
+  "sujet_fr": "Mayotte deux ans après Chido",
+  "sujet_monde": "Le Japon déploie ses missiles en Hokkaido",
+  "citations": [
+    {
+      "source_id": "afp",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "fait",
+      "url": null,
+      "titre": null,
+      "date_source": "2026-12"
+    },
+    {
+      "source_id": "la1ere",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "fait",
+      "url": "https://la1ere.franceinfo.fr/mayotte/reconstruction-de-mayotte-deux-ans-apres-chido-said-omar-oili-denonce-un-territoire-abandonne-de-la-republique-1766099.html",
+      "titre": "Reconstruction de Mayotte : deux ans après Chido, Saïd Omar Oili dénonce « un territoire abandonné de la République »",
+      "date_source": "2026-12"
+    },
+    {
+      "source_id": "la1ere",
+      "sujet": "FR",
+      "emplacement": "pour-aller-plus-loin",
+      "role": "fait",
+      "url": "https://la1ere.franceinfo.fr/mayotte/reconstruction-de-mayotte-deux-ans-apres-chido-said-omar-oili-denonce-un-territoire-abandonne-de-la-republique-1766099.html",
+      "titre": "Reconstruction de Mayotte : deux ans après Chido, Saïd Omar Oili dénonce « un territoire abandonné de la République »",
+      "date_source": "2026-12"
+    },
+    {
+      "source_id": "ifri",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": "https://www.ifri.org/fr/etudes/outremers-de-linsecurite-la-haute-intensite-scenarios-dagression",
+      "titre": "Outremers : de l'insécurité à la haute intensité, scénarios d'agression",
+      "date_source": "2026-12-02"
+    },
+    {
+      "source_id": "ifri",
+      "sujet": "FR",
+      "emplacement": "pour-aller-plus-loin",
+      "role": "analyse",
+      "url": "https://www.ifri.org/fr/etudes/outremers-de-linsecurite-la-haute-intensite-scenarios-dagression",
+      "titre": "Outremers : de l'insécurité à la haute intensité, scénarios d'agression",
+      "date_source": "2026-12-02"
+    },
+    {
+      "source_id": "france24",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "fait",
+      "url": "https://www.france24.com/fr/france/20260826-cyclone-chido-%C3%A0-mayotte-l-ex%C3%A9cutif-veut-h%C3%A2ter-la-reconstruction-qui-tarde-%C3%A0-se-concr%C3%A9tiser",
+      "titre": "Cyclone Chido : à Mayotte, l'exécutif veut hâter la reconstruction qui tarde à se concrétiser",
+      "date_source": "2026-08-26"
+    },
+    {
+      "source_id": "france24",
+      "sujet": "FR",
+      "emplacement": "pour-aller-plus-loin",
+      "role": "fait",
+      "url": "https://www.france24.com/fr/france/20260826-cyclone-chido-%C3%A0-mayotte-l-ex%C3%A9cutif-veut-h%C3%A2ter-la-reconstruction-qui-tarde-%C3%A0-se-concr%C3%A9tiser",
+      "titre": "Cyclone Chido : à Mayotte, l'exécutif veut hâter la reconstruction qui tarde à se concrétiser",
+      "date_source": "2026-08-26"
+    },
+    {
+      "source_id": "le-figaro",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": null,
+      "titre": null,
+      "date_source": null
+    },
+    {
+      "source_id": "liberation",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "opinion",
+      "url": null,
+      "titre": null,
+      "date_source": null
+    },
+    {
+      "source_id": "fondation-jean-jaures",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": null,
+      "titre": null,
+      "date_source": null
+    },
+    {
+      "source_id": "csis",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": null,
+      "titre": null,
+      "date_source": "2026-04"
+    },
+    {
+      "source_id": "al-jazeera",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": "https://www.aljazeera.com/news/2026/4/24/japan-builds-up-its-southern-shield-as-faith-in-us-security-cover-falters",
+      "titre": "Japan builds up its 'southern shield' as faith in US security cover falters",
+      "date_source": "2026-04-24"
+    },
+    {
+      "source_id": "al-jazeera",
+      "sujet": "Monde",
+      "emplacement": "pour-aller-plus-loin",
+      "role": "analyse",
+      "url": "https://www.aljazeera.com/news/2026/4/24/japan-builds-up-its-southern-shield-as-faith-in-us-security-cover-falters",
+      "titre": "Japan builds up its 'southern shield' as faith in US security cover falters",
+      "date_source": "2026-04-24"
+    },
+    {
+      "source_id": "scmp",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "fait",
+      "url": "https://www.scmp.com/week-asia/politics/article/3377749/japan-puts-long-range-missiles-hokkaido-russia-threatens-countermeasures",
+      "titre": "Japan puts long-range missiles in Hokkaido as Russia threatens countermeasures",
+      "date_source": "2026-12"
+    },
+    {
+      "source_id": "scmp",
+      "sujet": "Monde",
+      "emplacement": "pour-aller-plus-loin",
+      "role": "fait",
+      "url": "https://www.scmp.com/week-asia/politics/article/3377749/japan-puts-long-range-missiles-hokkaido-russia-threatens-countermeasures",
+      "titre": "Japan puts long-range missiles in Hokkaido as Russia threatens countermeasures",
+      "date_source": "2026-12"
+    }
+  ]
+}
