@@ -1,0 +1,169 @@
+{
+  "date": "2026-12-14",
+  "sujet_fr": "La France au G20 de Miami : l'Europe face au multilatéralisme de Trump",
+  "sujet_monde": "Ukraine : les trêves de fêtes de Trump, l'Europe entre espoir et marginalisation",
+  "citations": [
+    {
+      "source_id": "afp",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "fait",
+      "url": null,
+      "titre": null,
+      "date_source": null
+    },
+    {
+      "source_id": "politico-eu",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "fait",
+      "url": null,
+      "titre": "Macron and Burnham decline to stay at Trump's Doral resort during Miami G20 summit",
+      "date_source": "2026-12"
+    },
+    {
+      "source_id": "elysee",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "fait",
+      "url": null,
+      "titre": null,
+      "date_source": null
+    },
+    {
+      "source_id": "euronews",
+      "sujet": "FR",
+      "emplacement": "pour-aller-plus-loin",
+      "role": "fait",
+      "url": "https://www.euronews.com/2026/12/13/us-gears-up-to-host-g20-leaders-summit-in-miami-as-global-conflicts-loom-large",
+      "titre": "US gears up to host G20 leaders' summit in Miami as global conflicts loom large",
+      "date_source": "2026-12-13"
+    },
+    {
+      "source_id": "piie",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": "https://www.piie.com/blogs/realtime-economics/2026/miami-g20-summit-headed-train-wreck",
+      "titre": "Miami G20 Summit Headed for Train Wreck?",
+      "date_source": "2026-12"
+    },
+    {
+      "source_id": "piie",
+      "sujet": "FR",
+      "emplacement": "pour-aller-plus-loin",
+      "role": "analyse",
+      "url": "https://www.piie.com/blogs/realtime-economics/2026/miami-g20-summit-headed-train-wreck",
+      "titre": "Miami G20 Summit Headed for Train Wreck?",
+      "date_source": "2026-12"
+    },
+    {
+      "source_id": "ecfr",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": null,
+      "titre": null,
+      "date_source": null
+    },
+    {
+      "source_id": "la-libre",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "fait",
+      "url": "https://www.lalibre.be/dernieres-depeches/2026/12/11/trump-affaibli-accueille-le-g20-en-maitre-de-maison-S36I6IVA7ZHYNFXRRFMXL57IDE/",
+      "titre": "Trump, affaibli, accueille le G20 en maître de maison",
+      "date_source": "2026-12-11"
+    },
+    {
+      "source_id": "bloomberg",
+      "sujet": "FR",
+      "emplacement": "pour-aller-plus-loin",
+      "role": "analyse",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/macron-declines-trump-s-invitation-for-a-sleep-over-at-g-20",
+      "titre": "Trump's Doral G20 Venue Divides World Leaders on Where to Stay",
+      "date_source": "2026-12-04"
+    },
+    {
+      "source_id": "euronews",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "fait",
+      "url": null,
+      "titre": null,
+      "date_source": null
+    },
+    {
+      "source_id": "euronews",
+      "sujet": "Monde",
+      "emplacement": "pour-aller-plus-loin",
+      "role": "fait",
+      "url": "https://www.euronews.com/2026/12/11/trump-says-putin-has-agreed-to-festive-truces-in-ukraine-and-a-prisoner-swap",
+      "titre": "Trump says Putin has agreed to festive truces in Ukraine and a prisoner swap",
+      "date_source": "2026-12-11"
+    },
+    {
+      "source_id": "axios",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": "https://www.axios.com/2026/12/11/trump-putin-ukraine-ceasefire-holidays",
+      "titre": "Trump pushes holiday truce in Ukraine, but Christmas dates a sticking point",
+      "date_source": "2026-12-11"
+    },
+    {
+      "source_id": "axios",
+      "sujet": "Monde",
+      "emplacement": "pour-aller-plus-loin",
+      "role": "analyse",
+      "url": "https://www.axios.com/2026/12/11/trump-putin-ukraine-ceasefire-holidays",
+      "titre": "Trump pushes holiday truce in Ukraine, but Christmas dates a sticking point",
+      "date_source": "2026-12-11"
+    },
+    {
+      "source_id": "kyiv-independent",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": "https://kyivindependent.com/putin-agreed-to-holiday-ceasefire-over-new-year-and-orthodox-christmas-trump-says-despite-russias-repeated-truce-violations/",
+      "titre": "Putin agreed to holiday ceasefire, Trump says — despite Russia's repeated truce violations",
+      "date_source": "2026-12-11"
+    },
+    {
+      "source_id": "kyiv-independent",
+      "sujet": "Monde",
+      "emplacement": "pour-aller-plus-loin",
+      "role": "analyse",
+      "url": "https://kyivindependent.com/putin-agreed-to-holiday-ceasefire-over-new-year-and-orthodox-christmas-trump-says-despite-russias-repeated-truce-violations/",
+      "titre": "Putin agreed to holiday ceasefire, Trump says — despite Russia's repeated truce violations",
+      "date_source": "2026-12-11"
+    },
+    {
+      "source_id": "washington-post",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "fait",
+      "url": "https://www.washingtonpost.com/world/2026/12/11/russia-agrees-holiday-ceasefire-ukraine-after-trump-putin-call/",
+      "titre": "Russia agrees to holiday ceasefire in Ukraine after Trump-Putin call",
+      "date_source": "2026-12-11"
+    },
+    {
+      "source_id": "al-jazeera",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "fait",
+      "url": "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire",
+      "titre": "Putin and Zelenskyy support proposal for Russia-Ukraine holiday ceasefire",
+      "date_source": "2026-12-11"
+    },
+    {
+      "source_id": "bundesregierung",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "fait",
+      "url": null,
+      "titre": null,
+      "date_source": null
+    }
+  ]
+}
