@@ -1,0 +1,214 @@
+{
+  "date": "2026-12-15",
+  "sujet_fr": "Budget 2027 : la mitrailleuse du 49.3",
+  "sujet_monde": "Corée du Nord : Kim à Pékin et la triangulaire Washington-Pékin-Pyongyang",
+  "citations": [
+    {
+      "source_id": "france24",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "fait",
+      "url": "https://www.france24.com/fr/france/20261211-budget-lecornu-devrait-%C3%A9chapper-aux-premi%C3%A8res-motions-de-censure-mais-reste-sous-pression",
+      "titre": "Budget de la Sécu : Lecornu active le 49.3, le RN écarte la censure",
+      "date_source": "2026-12-11"
+    },
+    {
+      "source_id": "franceinfo",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "fait",
+      "url": "https://www.franceinfo.fr/economie/budget/direct-budget-2027-sebastien-lecornu-doit-affronter-quatre-motions-de-censure-de-la-gauche-lundi_8328189.html",
+      "titre": "Budget 2027 : Lecornu affronte quatre motions de censure de la gauche",
+      "date_source": "2026-12-14"
+    },
+    {
+      "source_id": "assemblee-nationale",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "fait",
+      "url": null,
+      "titre": null,
+      "date_source": null
+    },
+    {
+      "source_id": "insee",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "fait",
+      "url": null,
+      "titre": null,
+      "date_source": "2026-12"
+    },
+    {
+      "source_id": "ofce",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": null,
+      "titre": null,
+      "date_source": null
+    },
+    {
+      "source_id": "fondation-jean-jaures",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": null,
+      "titre": null,
+      "date_source": null
+    },
+    {
+      "source_id": "liberation",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "opinion",
+      "url": null,
+      "titre": null,
+      "date_source": null
+    },
+    {
+      "source_id": "le-figaro",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "opinion",
+      "url": null,
+      "titre": null,
+      "date_source": null
+    },
+    {
+      "source_id": "institut-montaigne",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": null,
+      "titre": null,
+      "date_source": "2026-12"
+    },
+    {
+      "source_id": "terra-nova",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": null,
+      "titre": null,
+      "date_source": null
+    },
+    {
+      "source_id": "france24",
+      "sujet": "FR",
+      "emplacement": "pour-aller-plus-loin",
+      "role": "fait",
+      "url": "https://www.france24.com/fr/france/20261211-budget-lecornu-devrait-%C3%A9chapper-aux-premi%C3%A8res-motions-de-censure-mais-reste-sous-pression",
+      "titre": "Budget de la Sécu : Lecornu active le 49.3, le RN écarte la censure",
+      "date_source": "2026-12-11"
+    },
+    {
+      "source_id": "lcp",
+      "sujet": "FR",
+      "emplacement": "pour-aller-plus-loin",
+      "role": "analyse",
+      "url": "https://lcp.fr/actualites/budget-2027-que-sont-les-ordonnances-et-dans-quels-cas-le-gouvernement-peut-il-les-utiliser",
+      "titre": "Budget 2027 : que sont les ordonnances et dans quels cas le gouvernement peut-il les utiliser ?",
+      "date_source": "2026-12"
+    },
+    {
+      "source_id": "franceinfo",
+      "sujet": "FR",
+      "emplacement": "pour-aller-plus-loin",
+      "role": "fait",
+      "url": "https://www.franceinfo.fr/economie/budget/direct-budget-2027-sebastien-lecornu-doit-affronter-quatre-motions-de-censure-de-la-gauche-lundi_8328189.html",
+      "titre": "Budget 2027 : Lecornu affronte quatre motions de censure de la gauche",
+      "date_source": "2026-12-14"
+    },
+    {
+      "source_id": "cbs-news",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "fait",
+      "url": "https://www.cbsnews.com/news/china-kim-jong-un-state-visit-xi-jinping-north-korea-nuclear-power-status/",
+      "titre": "China rolls out red carpet for Kim Jong Un state visit as North Korea cements its status as a nuclear power",
+      "date_source": "2026-12-01"
+    },
+    {
+      "source_id": "ap",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "fait",
+      "url": null,
+      "titre": null,
+      "date_source": "2026-12-09"
+    },
+    {
+      "source_id": "al-jazeera",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": "https://www.aljazeera.com/news/2026/12/1/why-is-north-koreas-kim-jong-un-visiting-china-now",
+      "titre": "Why is North Korea's Kim Jong Un visiting China now?",
+      "date_source": "2026-12-01"
+    },
+    {
+      "source_id": "38-north",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": null,
+      "titre": null,
+      "date_source": null
+    },
+    {
+      "source_id": "nbc-news",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "fait",
+      "url": "https://www.nbcnews.com/world/asia/kim-jong-un-north-korea-state-visit-china-xi-jinping-trump-rcna611927",
+      "titre": "North Korea's Kim Jong Un arrives in China on his first state visit",
+      "date_source": "2026-12-01"
+    },
+    {
+      "source_id": "csis",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": null,
+      "titre": null,
+      "date_source": null
+    },
+    {
+      "source_id": "asia-times",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": null,
+      "titre": null,
+      "date_source": null
+    },
+    {
+      "source_id": "npr",
+      "sujet": "Monde",
+      "emplacement": "pour-aller-plus-loin",
+      "role": "fait",
+      "url": "https://www.npr.org/2026/12/01/nx-s1-6060146/kim-jong-un-makes-first-state-visit-to-china-by-a-north-korean-leader-in-44-years",
+      "titre": "Kim Jong Un makes first state visit to China by a North Korean leader in 44 years",
+      "date_source": "2026-12-01"
+    },
+    {
+      "source_id": "al-jazeera",
+      "sujet": "Monde",
+      "emplacement": "pour-aller-plus-loin",
+      "role": "analyse",
+      "url": "https://www.aljazeera.com/news/2026/12/1/why-is-north-koreas-kim-jong-un-visiting-china-now",
+      "titre": "Why is North Korea's Kim Jong Un visiting China now?",
+      "date_source": "2026-12-01"
+    },
+    {
+      "source_id": "the-diplomat",
+      "sujet": "Monde",
+      "emplacement": "pour-aller-plus-loin",
+      "role": "analyse",
+      "url": "https://thediplomat.com/2026/12/north-korea-fires-ballistic-missiles-a-week-after-kims-china-trip/",
+      "titre": "North Korea Fires Ballistic Missiles a Week After Kim's China Trip",
+      "date_source": "2026-12-10"
+    }
+  ]
+}

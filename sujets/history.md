@@ -184,3 +184,4 @@ Une ligne par édition, ajoutée automatiquement par l'agent :
 - 2026-12-11 — FR : Le RN arbitre de la Ve République : survie du gouvernement Lecornu sur le fil | Monde : La conférence annuelle de Poutine : nucléaire, Donbas et défi à l'Occident
 - 2026-12-12 — FR : Mayotte deux ans après Chido : reconstruction en panne face à 2027 | Monde : Le Japon déploie ses missiles en Hokkaido et la rupture du pacifisme nippon
 - 2026-12-14 — FR : La France au G20 de Miami : l'Europe face au multilatéralisme de Trump | Monde : Ukraine : les trêves de fêtes de Trump, l'Europe entre espoir et marginalisation
+- 2026-12-15 — FR : Budget 2027 : la mitrailleuse du 49.3 et l'impasse institutionnelle à deux jours du 17 décembre | Monde : Corée du Nord : première visite d'État de Kim à Pékin en 44 ans, missiles et triangulaire Washington-Pékin-Pyongyang
