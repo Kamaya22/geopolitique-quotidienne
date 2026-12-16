@@ -1,0 +1,196 @@
+{
+  "date": "2026-12-16",
+  "sujet_fr": "Le missile balistique conventionnel français : ArianeGroup et la nouvelle doctrine de frappe en profondeur",
+  "sujet_monde": "L'accord commercial Inde–États-Unis du G20 de Miami : le pivot de Modi à l'ombre de la Chine",
+  "citations": [
+    {
+      "source_id": "ministere-armees",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "fait",
+      "url": null,
+      "titre": null,
+      "date_source": "2026-12-09"
+    },
+    {
+      "source_id": "arianegroup",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "fait",
+      "url": "https://press.ariane.group/frappe-dans-la-profondeur-la-dga-commande-a-arianegroup-letude-de-levee-de-risques-pour-le-developpement-de-missiles-balistiques-conventionnels/?lang=fra",
+      "titre": "Frappe dans la profondeur : la DGA commande à ArianeGroup l'étude de levée de risques pour le développement de missiles balistiques conventionnels",
+      "date_source": "2026-12-09"
+    },
+    {
+      "source_id": "arianegroup",
+      "sujet": "FR",
+      "emplacement": "pour-aller-plus-loin",
+      "role": "fait",
+      "url": "https://press.ariane.group/frappe-dans-la-profondeur-la-dga-commande-a-arianegroup-letude-de-levee-de-risques-pour-le-developpement-de-missiles-balistiques-conventionnels/?lang=fra",
+      "titre": "Frappe dans la profondeur : la DGA commande à ArianeGroup l'étude de levée de risques pour le développement de missiles balistiques conventionnels",
+      "date_source": "2026-12-09"
+    },
+    {
+      "source_id": "ifri",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": "https://ifri.org/en/studies/deep-precision-strikes-new-tool-strategic-competition",
+      "titre": "Deep Precision Strikes: A New Tool of Strategic Competition",
+      "date_source": "2025-01"
+    },
+    {
+      "source_id": "ifri",
+      "sujet": "FR",
+      "emplacement": "pour-aller-plus-loin",
+      "role": "analyse",
+      "url": "https://ifri.org/en/studies/deep-precision-strikes-new-tool-strategic-competition",
+      "titre": "Deep Precision Strikes: A New Tool of Strategic Competition",
+      "date_source": "2025-01"
+    },
+    {
+      "source_id": "zone-militaire",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": "https://www.opex360.com/2026/12/09/le-ministere-des-armees-confie-a-arianegroup-une-etude-sur-le-futur-missile-balistique-sol-sol-a-tres-longue-portee/",
+      "titre": "Le ministère des Armées confie à ArianeGroup une étude sur le futur missile balistique sol-sol à très longue portée",
+      "date_source": "2026-12-09"
+    },
+    {
+      "source_id": "zone-militaire",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": "https://www.opex360.com/2026/12/04/le-projet-de-developper-un-missile-balistique-sol-sol-de-2-500-km-de-portee-pour-larmee-de-terre-ne-fait-pas-lunanimite/",
+      "titre": "Le projet de développer un missile balistique sol-sol de 2 500 km de portée pour l'armée de Terre ne fait pas l'unanimité",
+      "date_source": "2026-12-04"
+    },
+    {
+      "source_id": "le-figaro",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "opinion",
+      "url": null,
+      "titre": null,
+      "date_source": null
+    },
+    {
+      "source_id": "politico-eu",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": null,
+      "titre": null,
+      "date_source": "2026-12"
+    },
+    {
+      "source_id": "iris",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": null,
+      "titre": null,
+      "date_source": null
+    },
+    {
+      "source_id": "fondation-jean-jaures",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": null,
+      "titre": null,
+      "date_source": null
+    },
+    {
+      "source_id": "times-of-israel",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": "https://fr.timesofisrael.com/le-futur-missile-balistique-francais-arme-politique-autant-que-militaire/",
+      "titre": "Le futur missile balistique français, arme politique autant que militaire",
+      "date_source": "2026-12"
+    },
+    {
+      "source_id": "times-of-israel",
+      "sujet": "FR",
+      "emplacement": "pour-aller-plus-loin",
+      "role": "analyse",
+      "url": "https://fr.timesofisrael.com/le-futur-missile-balistique-francais-arme-politique-autant-que-militaire/",
+      "titre": "Le futur missile balistique français, arme politique autant que militaire",
+      "date_source": "2026-12"
+    },
+    {
+      "source_id": "reuters",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "fait",
+      "url": null,
+      "titre": null,
+      "date_source": "2026-12-15"
+    },
+    {
+      "source_id": "afp",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "fait",
+      "url": null,
+      "titre": null,
+      "date_source": "2026-12-15"
+    },
+    {
+      "source_id": "reuters",
+      "sujet": "Monde",
+      "emplacement": "pour-aller-plus-loin",
+      "role": "fait",
+      "url": "https://www.dailymaverick.co.za/article/2026-12-15-india-us-agree-to-trade-deal-targeting-500-bln-trade-by-2030/",
+      "titre": "India-US agree to trade deal, targeting $500 bln trade by 2030",
+      "date_source": "2026-12-15"
+    },
+    {
+      "source_id": "reuters",
+      "sujet": "Monde",
+      "emplacement": "pour-aller-plus-loin",
+      "role": "fait",
+      "url": "https://www.yahoo.com/news/articles/modi-trump-announce-india-us-131726103.html",
+      "titre": "Modi, Trump announce India-US 'trade deal': What we know and what we don't",
+      "date_source": "2026-12"
+    },
+    {
+      "source_id": "dawn-pk",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "opinion",
+      "url": null,
+      "titre": null,
+      "date_source": "2026-12"
+    },
+    {
+      "source_id": "dawn-pk",
+      "sujet": "Monde",
+      "emplacement": "pour-aller-plus-loin",
+      "role": "opinion",
+      "url": "https://www.dawn.com/news/1970798",
+      "titre": "'American colony': Indian opposition slams Modi's BJP government for US-India trade deal",
+      "date_source": "2026-12"
+    },
+    {
+      "source_id": "gtri",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": null,
+      "titre": null,
+      "date_source": "2026-12"
+    },
+    {
+      "source_id": "csis",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": null,
+      "titre": null,
+      "date_source": null
+    }
+  ]
+}
