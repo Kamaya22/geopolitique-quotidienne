@@ -1,0 +1,295 @@
+{
+  "date": "2026-12-17",
+  "sujet_fr": "Budget 2027 : le Rubicon des ordonnances",
+  "sujet_monde": "Afghanistan-Pakistan : la guerre ouverte au cœur de l'Asie du Sud",
+  "citations": [
+    {
+      "source_id": "euronews",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "fait",
+      "url": "https://www.euronews.com/2026/12/14/french-pm-sebastien-lecornu-survives-new-no-confidence-votes-in-budget-marathon",
+      "titre": "French PM Sébastien Lecornu survives new no-confidence votes in budget marathon",
+      "date_source": "2026-12-14"
+    },
+    {
+      "source_id": "le-club-des-juristes",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": "https://www.leclubdesjuristes.com/opinion/le-gouvernement-et-les-ordonnances-budgetaires-je-taime-moi-non-plus-17955/",
+      "titre": "Le gouvernement et les ordonnances budgétaires : je t'aime moi non plus",
+      "date_source": "2026-12"
+    },
+    {
+      "source_id": "elabe",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "fait",
+      "url": "https://elabe.fr/lobservatoire-politique-decembre-2026/",
+      "titre": "L'Observatoire politique — Décembre 2026",
+      "date_source": "2026-12"
+    },
+    {
+      "source_id": "lcp",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": "https://lcp.fr/actualites/budget-2027-que-sont-les-ordonnances-et-dans-quels-cas-le-gouvernement-peut-il-les",
+      "titre": "Budget 2027 : que sont les ordonnances et dans quels cas le gouvernement peut-il les utiliser ?",
+      "date_source": "2026-12"
+    },
+    {
+      "source_id": "les-echos",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "opinion",
+      "url": null,
+      "titre": null,
+      "date_source": null
+    },
+    {
+      "source_id": "liberation",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "opinion",
+      "url": null,
+      "titre": null,
+      "date_source": null
+    },
+    {
+      "source_id": "terra-nova",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": null,
+      "titre": null,
+      "date_source": null
+    },
+    {
+      "source_id": "le-figaro",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": null,
+      "titre": null,
+      "date_source": null
+    },
+    {
+      "source_id": "le-club-des-juristes",
+      "sujet": "FR",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": null,
+      "titre": null,
+      "date_source": null
+    },
+    {
+      "source_id": "lcp",
+      "sujet": "FR",
+      "emplacement": "pour-aller-plus-loin",
+      "role": "analyse",
+      "url": "https://lcp.fr/actualites/budget-2027-que-sont-les-ordonnances-et-dans-quels-cas-le-gouvernement-peut-il-les",
+      "titre": "Budget 2027 : que sont les ordonnances et dans quels cas le gouvernement peut-il les utiliser ?",
+      "date_source": "2026-12"
+    },
+    {
+      "source_id": "le-club-des-juristes",
+      "sujet": "FR",
+      "emplacement": "pour-aller-plus-loin",
+      "role": "analyse",
+      "url": "https://www.leclubdesjuristes.com/opinion/le-gouvernement-et-les-ordonnances-budgetaires-je-taime-moi-non-plus-17955/",
+      "titre": "Le gouvernement et les ordonnances budgétaires : je t'aime moi non plus",
+      "date_source": "2026-12"
+    },
+    {
+      "source_id": "lcp",
+      "sujet": "FR",
+      "emplacement": "pour-aller-plus-loin",
+      "role": "analyse",
+      "url": "https://www.lcp.fr/actualites/ce-serait-une-catastrophe-ce-qui-pourrait-etre-bloque-jusqu-a-l-automne-2027-en-cas-d",
+      "titre": "Ce serait une catastrophe : ce qui pourrait être bloqué jusqu'à l'automne 2027 en cas d'absence de budget",
+      "date_source": "2026-12"
+    },
+    {
+      "source_id": "al-jazeera",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "fait",
+      "url": "https://www.aljazeera.com/news/2026/12/8/pakistani-air-strike-kills-three-afghan-soldiers-in-nimroz-official-says",
+      "titre": "Pakistani air strike kills three Afghan soldiers in Nimroz, official says",
+      "date_source": "2026-12-08"
+    },
+    {
+      "source_id": "france24",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "fait",
+      "url": "https://www.france24.com/en/middle-east/20261209-afghanistan-launches-retaliatory-strikes-on-pakistan-as-conflict-intensifies",
+      "titre": "Afghanistan launches strikes on Pakistan as conflict intensifies",
+      "date_source": "2026-12-09"
+    },
+    {
+      "source_id": "washington-post",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "fait",
+      "url": "https://www.washingtonpost.com/world/2026/12/09/afghanistan-pakistan-airstrikes-militants-taliban/23699018-f3ac-11f1-86fa-1c77a3d526b5_story.html",
+      "titre": "Afghanistan says it struck Pakistan in retaliation for deadly airstrikes",
+      "date_source": "2026-12-09"
+    },
+    {
+      "source_id": "pbs-news",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "fait",
+      "url": "https://www.pbs.org/newshour/world/pakistan-defense-minister-says-country-is-in-open-war-with-afghanistan-after-latest-strikes",
+      "titre": "Pakistan defense minister says country is in 'open war' with Afghanistan after latest strikes",
+      "date_source": "2026-02"
+    },
+    {
+      "source_id": "acled",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "fait",
+      "url": "https://acleddata.com/expert-comment/ttps-resurgence-lies-heart-afghanistan-pakistan-dispute",
+      "titre": "The TTP's resurgence lies at the heart of the Afghanistan-Pakistan dispute",
+      "date_source": "2026"
+    },
+    {
+      "source_id": "sipri",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "fait",
+      "url": null,
+      "titre": null,
+      "date_source": "2026"
+    },
+    {
+      "source_id": "cfr",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": "https://www.cfr.org/global-conflict-tracker/conflict/war-afghanistan",
+      "titre": "Conflict Between Afghanistan and Pakistan",
+      "date_source": "2026"
+    },
+    {
+      "source_id": "ohchr",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "fait",
+      "url": "https://www.ohchr.org/en/press-releases/2026/03/afghan-pakistani-border-un-experts-urgently-call-lasting-peace",
+      "titre": "Afghan–Pakistani border: UN experts urgently call for lasting peace",
+      "date_source": "2026-03"
+    },
+    {
+      "source_id": "npr",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "fait",
+      "url": "https://www.npr.org/2026/04/03/g-s1-116299/pakistan-says-a-new-round-of-peace-talks-with-afghanistan-is-underway-in-china",
+      "titre": "Pakistan says a new round of peace talks with Afghanistan is underway in China",
+      "date_source": "2026-04-03"
+    },
+    {
+      "source_id": "ifri",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": "https://www.ifri.org/en/editorials/afghanistan-pakistan-overlooked-war-margins-middle-east-conflict",
+      "titre": "Afghanistan-Pakistan: The Overlooked War at the Margins of the Middle East Conflict",
+      "date_source": "2026"
+    },
+    {
+      "source_id": "crisisgroup",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": null,
+      "titre": null,
+      "date_source": null
+    },
+    {
+      "source_id": "dawn",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "opinion",
+      "url": null,
+      "titre": null,
+      "date_source": null
+    },
+    {
+      "source_id": "al-jazeera",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": null,
+      "titre": null,
+      "date_source": null
+    },
+    {
+      "source_id": "ohchr",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "opinion",
+      "url": null,
+      "titre": null,
+      "date_source": null
+    },
+    {
+      "source_id": "crisisgroup",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": null,
+      "titre": null,
+      "date_source": null
+    },
+    {
+      "source_id": "the-diplomat",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "analyse",
+      "url": null,
+      "titre": null,
+      "date_source": "2026"
+    },
+    {
+      "source_id": "chinese-foreign-ministry",
+      "sujet": "Monde",
+      "emplacement": "texte",
+      "role": "opinion",
+      "url": null,
+      "titre": null,
+      "date_source": null
+    },
+    {
+      "source_id": "ifri",
+      "sujet": "Monde",
+      "emplacement": "pour-aller-plus-loin",
+      "role": "analyse",
+      "url": "https://www.ifri.org/en/editorials/afghanistan-pakistan-overlooked-war-margins-middle-east-conflict",
+      "titre": "Afghanistan-Pakistan: The Overlooked War at the Margins of the Middle East Conflict",
+      "date_source": "2026"
+    },
+    {
+      "source_id": "cfr",
+      "sujet": "Monde",
+      "emplacement": "pour-aller-plus-loin",
+      "role": "analyse",
+      "url": "https://www.cfr.org/global-conflict-tracker/conflict/war-afghanistan",
+      "titre": "Conflict Between Afghanistan and Pakistan",
+      "date_source": "2026"
+    },
+    {
+      "source_id": "pbs-news",
+      "sujet": "Monde",
+      "emplacement": "pour-aller-plus-loin",
+      "role": "fait",
+      "url": "https://www.pbs.org/newshour/world/pakistan-defense-minister-says-country-is-in-open-war-with-afghanistan-after-latest-strikes",
+      "titre": "Pakistan defense minister says country is in 'open war' with Afghanistan after latest strikes",
+      "date_source": "2026-02"
+    }
+  ]
+}

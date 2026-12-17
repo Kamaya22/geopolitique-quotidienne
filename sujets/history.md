@@ -186,3 +186,4 @@ Une ligne par édition, ajoutée automatiquement par l'agent :
 - 2026-12-14 — FR : La France au G20 de Miami : l'Europe face au multilatéralisme de Trump | Monde : Ukraine : les trêves de fêtes de Trump, l'Europe entre espoir et marginalisation
 - 2026-12-15 — FR : Budget 2027 : la mitrailleuse du 49.3 et l'impasse institutionnelle à deux jours du 17 décembre | Monde : Corée du Nord : première visite d'État de Kim à Pékin en 44 ans, missiles et triangulaire Washington-Pékin-Pyongyang
 - 2026-12-16 — FR : Le missile balistique conventionnel français : ArianeGroup et la nouvelle doctrine de frappe en profondeur | Monde : L'accord commercial Inde–États-Unis du G20 de Miami : le pivot de Modi à l'ombre de la Chine
+- 2026-12-17 — FR : Budget 2027 : le Rubicon des ordonnances | Monde : Afghanistan-Pakistan : la guerre ouverte au cœur de l'Asie du Sud
