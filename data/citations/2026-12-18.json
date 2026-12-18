@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-18",
+  "sujet_fr": "Budget 2027 : le marathon des 49.3 s'achève, le RN en arbitre silencieux",
+  "sujet_monde": "Ormuz : mines, escortes américaines et mémorandum d'Islamabad en suspens",
+  "citations": [
+    {"source_id":"lcp","sujet":"FR","emplacement":"pour-aller-plus-loin","role":"fait","url":"https://lcp.fr/actualites/budget-2027-passage-en-force-solution-la-moins-pire-les-reactions-au-493-declenche-par","titre":"Budget 2027: 'passage en force', 'solution la moins pire'... Les réactions au 49.3 déclenché par Sébastien Lecornu","date_source":"2026-12"},
+    {"source_id":"franceinfo","sujet":"FR","emplacement":"pour-aller-plus-loin","role":"analyse","url":"https://www.franceinfo.fr/politique/gouvernement-de-sebastien-lecornu/budget-2027-comment-sebastien-lecornu-a-t-il-obtenu-la-non-censure-du-rn_8325903.html","titre":"Budget 2027 : comment Sébastien Lecornu a-t-il obtenu la non-censure du RN ?","date_source":"2026-12"},
+    {"source_id":"france24","sujet":"FR","emplacement":"pour-aller-plus-loin","role":"fait","url":"https://www.france24.com/fr/france/20261216-france-budget-securit%C3%A9-sociale-adopte-nouvelle-lecture-apr%C3%A8s-echec-motions-censure","titre":"Le budget de l'État adopté à l'Assemblée nationale après l'échec des motions de censure","date_source":"2026-12-16"},
+    {"source_id":"lcp","sujet":"FR","emplacement":"texte","role":"fait","url":null,"titre":null,"date_source":null},
+    {"source_id":"franceinfo","sujet":"FR","emplacement":"texte","role":"fait","url":null,"titre":null,"date_source":null},
+    {"source_id":"le-club-des-juristes","sujet":"FR","emplacement":"texte","role":"analyse","url":"https://www.leclubdesjuristes.com/?p=16812","titre":"Budget 2027 : le Premier ministre écarte le recours à une loi spéciale","date_source":"2026-12"},
+    {"source_id":"al-jazeera","sujet":"Monde","emplacement":"pour-aller-plus-loin","role":"analyse","url":"https://www.aljazeera.com/news/2026/12/6/is-iran-using-oman-cove-smugglers-as-cover-for-attacks-on-hormuz-ships","titre":"Is Iran using Oman cove smugglers as cover for attacks on Hormuz ships?","date_source":"2026-12-06"},
+    {"source_id":"crisisgroup","sujet":"Monde","emplacement":"pour-aller-plus-loin","role":"analyse","url":"https://www.crisisgroup.org/trigger-list/iran-usisrael-trigger-list/flashpoints/strait-hormuz","titre":"Strait of Hormuz","date_source":null},
+    {"source_id":"al-jazeera","sujet":"Monde","emplacement":"pour-aller-plus-loin","role":"fait","url":"https://www.aljazeera.com/news/2026/8/16/us-iran-mou-is-set-to-expire-what-to-know","titre":"US-Iran MoU ends: What happens next?","date_source":"2026-08-16"},
+    {"source_id":"al-jazeera","sujet":"Monde","emplacement":"texte","role":"fait","url":null,"titre":null,"date_source":null},
+    {"source_id":"tass","sujet":"Monde","emplacement":"texte","role":"opinion","url":"https://tass.com/world/2235043","titre":"Two tankers under US air cover hit mines in Strait of Hormuz — IRGC","date_source":"2026-12-15"},
+    {"source_id":"tass","sujet":"Monde","emplacement":"texte","role":"opinion","url":"https://tass.com/world/2235421","titre":"Iran vows to reopen Hormuz 'tomorrow' if US honors its commitments","date_source":"2026-12-15"}
+  ]
+}
