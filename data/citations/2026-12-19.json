@@ -1,0 +1,151 @@
+{
+ "date": "2026-12-19",
+ "sujet_fr": "Macron recadre Trump : Paris, capitale de l'Ukraine qui manque d'intercepteurs",
+ "sujet_monde": "Kushner et Witkoff à la frontière bélarusse : un échange de prisonniers, pas une paix",
+ "citations": [
+  {
+   "source_id": "euronews",
+   "sujet": "FR",
+   "emplacement": "pour-aller-plus-loin",
+   "role": "fait",
+   "url": "https://www.euronews.com/2026/12/16/macron-hits-back-at-trump-ukraine-will-not-accept-capitulation-or-loss-of-sovereignty",
+   "titre": "Macron hits back at Trump: 'Ukraine will not accept capitulation or loss of sovereignty'",
+   "date_source": "2026-12-16"
+  },
+  {
+   "source_id": "ap",
+   "sujet": "FR",
+   "emplacement": "pour-aller-plus-loin",
+   "role": "fait",
+   "url": "https://www.pbs.org/newshour/world/macron-rebukes-trump-over-his-ukraine-remarks-as-zelenskyy-seeks-missile-defense-help-in-paris",
+   "titre": "Macron rebukes Trump over his Ukraine remarks as Zelenskyy seeks missile defense help in Paris",
+   "date_source": "2026-12-16"
+  },
+  {
+   "source_id": "bloomberg",
+   "sujet": "FR",
+   "emplacement": "pour-aller-plus-loin",
+   "role": "analyse",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-16/zelenskyy-visits-paris-to-rally-support-for-patriot-alternative",
+   "titre": "Zelenskyy Meets Macron in Paris to Advance European Freyja Air Defense Plan",
+   "date_source": "2026-12-16"
+  },
+  {
+   "source_id": "euronews",
+   "sujet": "FR",
+   "emplacement": "texte",
+   "role": "fait",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "washington-post",
+   "sujet": "FR",
+   "emplacement": "texte",
+   "role": "fait",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "ap",
+   "sujet": "FR",
+   "emplacement": "texte",
+   "role": "fait",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "ms-now",
+   "sujet": "FR",
+   "emplacement": "texte",
+   "role": "opinion",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "afp",
+   "sujet": "Monde",
+   "emplacement": "pour-aller-plus-loin",
+   "role": "fait",
+   "url": "https://www.bangkokpost.com/world/3374011/us-envoys-confront-limits-of-diplomacy-in-ukraine",
+   "titre": "US envoys Kushner, Witkoff confront limits of diplomacy in Ukraine",
+   "date_source": "2026-12-17"
+  },
+  {
+   "source_id": "abc-news-au",
+   "sujet": "Monde",
+   "emplacement": "pour-aller-plus-loin",
+   "role": "fait",
+   "url": "https://www.abc.net.au/news/2026-12-17/russia-ukraine-prisoner-swap-kushner-witkoff-trump/107509572",
+   "titre": "Trump envoys Kushner and Witkoff visit Russia-Ukraine POW swap",
+   "date_source": "2026-12-17"
+  },
+  {
+   "source_id": "moscow-times",
+   "sujet": "Monde",
+   "emplacement": "pour-aller-plus-loin",
+   "role": "fait",
+   "url": "https://www.themoscowtimes.com/2026/12/16/russia-and-ukraine-begin-second-day-of-major-pow-exchange-a812538",
+   "titre": "Russia and Ukraine Begin Second Day of Major POW Exchange",
+   "date_source": "2026-12-16"
+  },
+  {
+   "source_id": "ms-now",
+   "sujet": "Monde",
+   "emplacement": "pour-aller-plus-loin",
+   "role": "opinion",
+   "url": "https://ms.now/rachel-maddow-show/maddowblog/kushner-witkoff-russia-ukraine-war-envoys-putin",
+   "titre": "Why Kushner and Witkoff refuse to acknowledge the facts about Russia's invasion of Ukraine",
+   "date_source": "2026-12"
+  },
+  {
+   "source_id": "kyiv-independent",
+   "sujet": "Monde",
+   "emplacement": "texte",
+   "role": "fait",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "reuters",
+   "sujet": "Monde",
+   "emplacement": "texte",
+   "role": "fait",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "afp",
+   "sujet": "Monde",
+   "emplacement": "texte",
+   "role": "analyse",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "moscow-times",
+   "sujet": "Monde",
+   "emplacement": "texte",
+   "role": "fait",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "ms-now",
+   "sujet": "Monde",
+   "emplacement": "texte",
+   "role": "opinion",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  }
+ ]
+}
