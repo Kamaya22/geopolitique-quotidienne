@@ -189,3 +189,4 @@ Une ligne par édition, ajoutée automatiquement par l'agent :
 - 2026-12-17 — FR : Budget 2027 : le Rubicon des ordonnances | Monde : Afghanistan-Pakistan : la guerre ouverte au cœur de l'Asie du Sud
 - 2026-12-18 — FR : Budget 2027 : le marathon des 49.3 s'achève, le RN en arbitre silencieux | Monde : Ormuz : mines, escortes américaines et mémorandum d'Islamabad en suspens
 - 2026-12-19 — FR : Macron recadre Trump : Paris, capitale de l'Ukraine qui manque d'intercepteurs | Monde : Kushner et Witkoff à la frontière bélarusse : un échange de prisonniers, pas une paix
+- 2026-12-20 — FR : Budget 2027 adopté : la victoire sous surveillance de Lecornu et l'ultime recours aux Sages | Monde : Israël : Eisenkot, un gouvernement minoritaire face à la rue de Netanyahu

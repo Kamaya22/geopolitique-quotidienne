@@ -1,0 +1,169 @@
+{
+ "date": "2026-12-20",
+ "sujet_fr": "Budget 2027 adopté : la victoire sous surveillance de Lecornu et l'ultime recours aux Sages",
+ "sujet_monde": "Israël : Eisenkot, un gouvernement minoritaire face à la rue de Netanyahu",
+ "citations": [
+  {
+   "source_id": "lcp",
+   "sujet": "FR",
+   "emplacement": "pour-aller-plus-loin",
+   "role": "fait",
+   "url": "https://lcp.fr/actualites/budget-2027-sebastien-lecornu-declenche-les-deux-derniers-493-de-la-sequence-budgetaire",
+   "titre": "Budget 2027: Sébastien Lecornu déclenche les deux derniers 49.3 de la séquence budgétaire",
+   "date_source": "2026-12-16"
+  },
+  {
+   "source_id": "europe1",
+   "sujet": "FR",
+   "emplacement": "pour-aller-plus-loin",
+   "role": "analyse",
+   "url": "https://www.europe1.fr/politique/budget-2027-adopte-en-echappant-a-plusieurs-motions-de-censure-sebastien-lecornu-a-tenu-son-pari-1261619",
+   "titre": "Budget 2027 adopté : en échappant à plusieurs motions de censure, Sébastien Lecornu a tenu son pari",
+   "date_source": "2026-12-18"
+  },
+  {
+   "source_id": "le-jdd",
+   "sujet": "FR",
+   "emplacement": "pour-aller-plus-loin",
+   "role": "fait",
+   "url": "https://www.lejdd.fr/economie/budget-2027-les-deputes-macronistes-saisiront-le-conseil-constitutionnel-191479",
+   "titre": "Budget 2027 : les députés macronistes saisiront le Conseil constitutionnel",
+   "date_source": "2026-12"
+  },
+  {
+   "source_id": "lcp",
+   "sujet": "FR",
+   "emplacement": "texte",
+   "role": "fait",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "ouest-france",
+   "sujet": "FR",
+   "emplacement": "texte",
+   "role": "fait",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "franceinfo",
+   "sujet": "FR",
+   "emplacement": "texte",
+   "role": "fait",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "europe1",
+   "sujet": "FR",
+   "emplacement": "texte",
+   "role": "analyse",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "le-jdd",
+   "sujet": "FR",
+   "emplacement": "texte",
+   "role": "fait",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "cnews",
+   "sujet": "FR",
+   "emplacement": "texte",
+   "role": "analyse",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "public-senat",
+   "sujet": "FR",
+   "emplacement": "texte",
+   "role": "fait",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "abc-news-au",
+   "sujet": "Monde",
+   "emplacement": "pour-aller-plus-loin",
+   "role": "fait",
+   "url": "https://www.abc.net.au/news/2026-12-20/netanyahu-calls-for-toppling-of-israel-eisenkot-government/107521010",
+   "titre": "Netanyahu calls for toppling of Eisenkot government as violent Israeli protests reignite",
+   "date_source": "2026-12-20"
+  },
+  {
+   "source_id": "scmp",
+   "sujet": "Monde",
+   "emplacement": "pour-aller-plus-loin",
+   "role": "fait",
+   "url": "https://www.scmp.com/news/world/middle-east/article/3378731/israel-protests-turn-violent-netanyahu-calls-toppling-eisenkots-government",
+   "titre": "Israel protests turn violent, as Netanyahu calls for toppling Eisenkot's government",
+   "date_source": "2026-12-20"
+  },
+  {
+   "source_id": "al-jazeera",
+   "sujet": "Monde",
+   "emplacement": "pour-aller-plus-loin",
+   "role": "analyse",
+   "url": "https://aljazeera.com/news/2026/12/2/whats-behind-netanyahus-call-for-protests-against-eisenkots-coalition",
+   "titre": "What's behind Netanyahu's call for protests against Eisenkot's coalition?",
+   "date_source": "2026-12-02"
+  },
+  {
+   "source_id": "abc-news-au",
+   "sujet": "Monde",
+   "emplacement": "texte",
+   "role": "fait",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "scmp",
+   "sujet": "Monde",
+   "emplacement": "texte",
+   "role": "fait",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "al-jazeera",
+   "sujet": "Monde",
+   "emplacement": "texte",
+   "role": "analyse",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "jerusalem-post",
+   "sujet": "Monde",
+   "emplacement": "texte",
+   "role": "fait",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "fox-news",
+   "sujet": "Monde",
+   "emplacement": "texte",
+   "role": "fait",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  }
+ ]
+}
