@@ -1,0 +1,169 @@
+{
+ "date": "2026-12-21",
+ "sujet_fr": "Macron au Liban : le dernier Noël avec les Casques bleus de la FINUL",
+ "sujet_monde": "Beyrouth : le Hezbollah dans la rue contre l'interdiction de ses armes",
+ "citations": [
+  {
+   "source_id": "un-news",
+   "sujet": "FR",
+   "emplacement": "pour-aller-plus-loin",
+   "role": "fait",
+   "url": "https://news.un.org/fr/story/2026/12/1160041",
+   "titre": "Liban : l'ONU aménage le retrait des Casques bleus sans trancher l'après-FINUL",
+   "date_source": "2026-12"
+  },
+  {
+   "source_id": "france24",
+   "sujet": "FR",
+   "emplacement": "pour-aller-plus-loin",
+   "role": "fait",
+   "url": "https://www.france24.com/fr/info-en-continu/20250828-le-conseil-de-s%C3%A9curit%C3%A9-de-l-onu-se-prononce-sur-la-fin-des-casques-bleus-au-liban",
+   "titre": "Mandat de la Finul prolongé une dernière fois : les Casques bleus quitteront le Liban en 2027",
+   "date_source": "2025-08-28"
+  },
+  {
+   "source_id": "i24news-fr",
+   "sujet": "FR",
+   "emplacement": "pour-aller-plus-loin",
+   "role": "analyse",
+   "url": "https://www.i24news.tv/fr/actu/international/moyen-orient/artc-liban-le-conseil-de-securite-confirme-la-fin-du-mandat-de-la-finul",
+   "titre": "Liban : le Conseil de sécurité confirme la fin du mandat de la FINUL",
+   "date_source": null
+  },
+  {
+   "source_id": "un-news",
+   "sujet": "FR",
+   "emplacement": "texte",
+   "role": "fait",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "france24",
+   "sujet": "FR",
+   "emplacement": "texte",
+   "role": "analyse",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "i24news-fr",
+   "sujet": "FR",
+   "emplacement": "texte",
+   "role": "opinion",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "arab-news",
+   "sujet": "FR",
+   "emplacement": "texte",
+   "role": "opinion",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "france24",
+   "sujet": "Monde",
+   "emplacement": "pour-aller-plus-loin",
+   "role": "fait",
+   "url": "https://www.france24.com/en/middle-east/20261220-hezbollah-steps-up-beirut-protests-with-rally-near-lebanese-pm-s-office",
+   "titre": "At least one person killed after Hezbollah stages largest anti-government rally yet in Beirut",
+   "date_source": "2026-12-20"
+  },
+  {
+   "source_id": "pbs-news",
+   "sujet": "Monde",
+   "emplacement": "pour-aller-plus-loin",
+   "role": "fait",
+   "url": "https://www.pbs.org/newshour/world/hezbollah-supporters-stream-into-beirut-in-biggest-anti-government-protest-in-weeks",
+   "titre": "Hezbollah supporters stream into Beirut in biggest anti-government protest in weeks",
+   "date_source": "2026-12"
+  },
+  {
+   "source_id": "al-jazeera",
+   "sujet": "Monde",
+   "emplacement": "pour-aller-plus-loin",
+   "role": "analyse",
+   "url": "https://www.aljazeera.com/news/2026/12/8/hezbollah-standoff-with-lebanese-government-escalates-as-protests-spread",
+   "titre": "Lebanese gov't doubles down on Hezbollah case, as protests intensify",
+   "date_source": "2026-12-08"
+  },
+  {
+   "source_id": "afp",
+   "sujet": "Monde",
+   "emplacement": "texte",
+   "role": "fait",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "reuters",
+   "sujet": "Monde",
+   "emplacement": "texte",
+   "role": "fait",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "middle-east-eye",
+   "sujet": "Monde",
+   "emplacement": "texte",
+   "role": "fait",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "al-jazeera",
+   "sujet": "Monde",
+   "emplacement": "texte",
+   "role": "analyse",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "pbs-news",
+   "sujet": "Monde",
+   "emplacement": "texte",
+   "role": "analyse",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "npr",
+   "sujet": "Monde",
+   "emplacement": "texte",
+   "role": "analyse",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "iran-international",
+   "sujet": "Monde",
+   "emplacement": "texte",
+   "role": "analyse",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "times-of-israel",
+   "sujet": "Monde",
+   "emplacement": "texte",
+   "role": "analyse",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  }
+ ]
+}
