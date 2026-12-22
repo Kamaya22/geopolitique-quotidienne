@@ -1,0 +1,124 @@
+{
+ "date": "2026-12-22",
+ "sujet_fr": "Budget 2027 : les Sages face à la rétroactivité fiscale",
+ "sujet_monde": "Ukraine : Witkoff et Kushner aspirés dans l'« architecture de sécurité européenne »",
+ "citations": [
+  {
+   "source_id": "lcp",
+   "sujet": "FR",
+   "emplacement": "pour-aller-plus-loin",
+   "role": "fait",
+   "url": "https://lcp.fr/actualites/budget-et-maintenant-la-balle-revient-au-conseil-constitutionnel-447217",
+   "titre": "Budget : et maintenant, la balle revient au Conseil constitutionnel",
+   "date_source": "2026-12"
+  },
+  {
+   "source_id": "franceinfo",
+   "sujet": "FR",
+   "emplacement": "pour-aller-plus-loin",
+   "role": "analyse",
+   "url": "https://www.franceinfo.fr/economie/budget/pourquoi-plusieurs-mesures-du-budget-2027-risquent-d-etre-retoquees_8338586.html",
+   "titre": "Pourquoi plusieurs mesures du budget 2027 risquent d'être retoquées ?",
+   "date_source": "2026-12"
+  },
+  {
+   "source_id": "public-senat",
+   "sujet": "FR",
+   "emplacement": "pour-aller-plus-loin",
+   "role": "analyse",
+   "url": "https://www.publicsenat.fr/actualites/politique/budget-2027-les-mesures-que-les-senateurs-sappretent-a-contester-devant-le-conseil-constitutionnel",
+   "titre": "Budget 2027 : les mesures que les sénateurs s'apprêtent à contester devant le Conseil constitutionnel",
+   "date_source": "2026-12"
+  },
+  {
+   "source_id": "franceinfo",
+   "sujet": "FR",
+   "emplacement": "texte",
+   "role": "fait",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "le-jdd",
+   "sujet": "FR",
+   "emplacement": "texte",
+   "role": "fait",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "public-senat",
+   "sujet": "FR",
+   "emplacement": "texte",
+   "role": "analyse",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "lcp",
+   "sujet": "FR",
+   "emplacement": "texte",
+   "role": "fait",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "washington-post",
+   "sujet": "Monde",
+   "emplacement": "pour-aller-plus-loin",
+   "role": "analyse",
+   "url": "https://www.washingtonpost.com/world/2026/12/06/witkoff-kushner-tout-progress-ukraine-critics-say-theyre-out-their-depth/",
+   "titre": "Witkoff and Kushner tout 'progress' on Ukraine. Critics say they're out of their depth.",
+   "date_source": "2026-12-06"
+  },
+  {
+   "source_id": "meduza",
+   "sujet": "Monde",
+   "emplacement": "pour-aller-plus-loin",
+   "role": "analyse",
+   "url": "https://meduza.io/en/feature/2026/12/07/we-are-all-laughing-at-them-russian-officials-mock-trump-s-peace-envoys-witkoff-and-kushner-according-to-the-washington-post",
+   "titre": "'We are all laughing at them': Russian officials mock Trump's peace envoys Witkoff and Kushner, according to The Washington Post",
+   "date_source": "2026-12-07"
+  },
+  {
+   "source_id": "europe1",
+   "sujet": "Monde",
+   "emplacement": "pour-aller-plus-loin",
+   "role": "fait",
+   "url": "https://www.europe1.fr/international/guerre-en-ukraine-le-kremlin-pret-a-des-negociations-trilaterales-mi-novembre-1170792",
+   "titre": "Guerre en Ukraine : le Kremlin prêt à des négociations trilatérales mi-novembre",
+   "date_source": null
+  },
+  {
+   "source_id": "washington-post",
+   "sujet": "Monde",
+   "emplacement": "texte",
+   "role": "analyse",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "meduza",
+   "sujet": "Monde",
+   "emplacement": "texte",
+   "role": "analyse",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "europe1",
+   "sujet": "Monde",
+   "emplacement": "texte",
+   "role": "fait",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  }
+ ]
+}
