@@ -1,0 +1,151 @@
+{
+ "date": "2026-12-23",
+ "sujet_fr": "Après la FINUL : Macron plaide pour une « nouvelle mission multinationale » au Liban",
+ "sujet_monde": "Yémen : la guerre saoudo-houthie entre dans son sixième mois",
+ "citations": [
+  {
+   "source_id": "franceinfo",
+   "sujet": "FR",
+   "emplacement": "pour-aller-plus-loin",
+   "role": "fait",
+   "url": "https://franceinfo.fr/politique/emmanuel-macron/au-liban-emmanuel-macron-appelle-au-deploiement-d-une-nouvelle-mission-multinationale-apres-la-finul_8339099.html",
+   "titre": "Au Liban, Emmanuel Macron appelle au déploiement d'une « nouvelle mission multinationale » pour succéder à la Finul",
+   "date_source": "2026-12"
+  },
+  {
+   "source_id": "franceinfo",
+   "sujet": "FR",
+   "emplacement": "pour-aller-plus-loin",
+   "role": "fait",
+   "url": "https://www.franceinfo.fr/monde/proche-orient/liban/direct-au-deuxieme-jour-de-sa-visite-au-liban-emmanuel-macron-attendu-a-beyrouth-pour-soutenir-le-president-joseph-aoun_8339540.html",
+   "titre": "Emmanuel Macron au Liban : « Il ne faut pas abandonner la Finul »",
+   "date_source": "2026-12-22"
+  },
+  {
+   "source_id": "euronews",
+   "sujet": "FR",
+   "emplacement": "pour-aller-plus-loin",
+   "role": "fait",
+   "url": "https://fr.euronews.com/my-europe/2026/04/21/emmanuel-macron-acceuille-le-premier-ministre-libanais-sur-fond-de-crise-securitaire-et-di",
+   "titre": "Emmanuel Macron accueille le Premier ministre libanais sur fond de crise sécuritaire",
+   "date_source": "2026-04-21"
+  },
+  {
+   "source_id": "franceinfo",
+   "sujet": "FR",
+   "emplacement": "texte",
+   "role": "fait",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "franceinfo",
+   "sujet": "FR",
+   "emplacement": "texte",
+   "role": "fait",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "euronews",
+   "sujet": "FR",
+   "emplacement": "texte",
+   "role": "fait",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "elysee",
+   "sujet": "FR",
+   "emplacement": "texte",
+   "role": "fait",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "al-jazeera",
+   "sujet": "Monde",
+   "emplacement": "pour-aller-plus-loin",
+   "role": "fait",
+   "url": "https://www.aljazeera.com/news/2026/12/9/saudi-led-coalition-yemeni-government-attack-houthis-after-riyadh-strike",
+   "titre": "Saudi-led coalition, Yemeni government attack Houthis after Riyadh strike",
+   "date_source": "2026-12-09"
+  },
+  {
+   "source_id": "al-jazeera",
+   "sujet": "Monde",
+   "emplacement": "pour-aller-plus-loin",
+   "role": "fait",
+   "url": "https://aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations",
+   "titre": "Houthis claim strikes on Saudi power stations, urge port evacuations",
+   "date_source": "2026-12-19"
+  },
+  {
+   "source_id": "la-libre",
+   "sujet": "Monde",
+   "emplacement": "pour-aller-plus-loin",
+   "role": "fait",
+   "url": "https://lalibre.be/dernieres-depeches/2026/12/22/yemen-19-morts-dans-une-frappe-saoudienne-selon-les-houthis-qui-annoncent-une-riposte-Q6IYIH2FH5D4NMCTPUNLZCZP7I",
+   "titre": "Yémen : 19 morts dans une frappe saoudienne, selon les Houthis qui annoncent une riposte",
+   "date_source": "2026-12-22"
+  },
+  {
+   "source_id": "la-libre",
+   "sujet": "Monde",
+   "emplacement": "texte",
+   "role": "fait",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "al-jazeera",
+   "sujet": "Monde",
+   "emplacement": "texte",
+   "role": "fait",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "al-jazeera",
+   "sujet": "Monde",
+   "emplacement": "texte",
+   "role": "fait",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "al-jazeera",
+   "sujet": "Monde",
+   "emplacement": "texte",
+   "role": "opinion",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "onu",
+   "sujet": "Monde",
+   "emplacement": "texte",
+   "role": "fait",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "euronews",
+   "sujet": "Monde",
+   "emplacement": "texte",
+   "role": "fait",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  }
+ ]
+}
