@@ -1,0 +1,160 @@
+{
+ "date": "2026-12-24",
+ "sujet_fr": "Budget 2027 : toutes les oppositions devant les Sages, et le RN en ombre portée",
+ "sujet_monde": "Israël–États-Unis : Eisenkot face à Trump, la fin du « chèque en blanc » ?",
+ "citations": [
+  {
+   "source_id": "lcp",
+   "sujet": "FR",
+   "emplacement": "pour-aller-plus-loin",
+   "role": "fait",
+   "url": "https://lcp.fr/actualites/budget-et-maintenant-la-balle-revient-au-conseil-constitutionnel-447217",
+   "titre": "Budget : et maintenant, la balle revient au Conseil constitutionnel",
+   "date_source": "2026-12"
+  },
+  {
+   "source_id": "le-club-des-juristes",
+   "sujet": "FR",
+   "emplacement": "pour-aller-plus-loin",
+   "role": "fait",
+   "url": "https://www.leclubdesjuristes.com/en-bref/budget-securite-sociale-2027-saisine-du-conseil-constitutionnel-par-la-gauche-19209/",
+   "titre": "Budget sécurité sociale 2027 : saisine du Conseil constitutionnel par la gauche",
+   "date_source": "2026-12"
+  },
+  {
+   "source_id": "public-senat",
+   "sujet": "FR",
+   "emplacement": "pour-aller-plus-loin",
+   "role": "fait",
+   "url": "https://www.publicsenat.fr/actualites/politique/budget-2027-les-mesures-que-les-senateurs-sappretent-a-contester-devant-le-conseil-constitutionnel",
+   "titre": "Budget 2027 : les mesures que les sénateurs s'apprêtent à contester devant le Conseil constitutionnel",
+   "date_source": "2026-12"
+  },
+  {
+   "source_id": "lcp",
+   "sujet": "FR",
+   "emplacement": "texte",
+   "role": "fait",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "investir",
+   "sujet": "FR",
+   "emplacement": "texte",
+   "role": "fait",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "public-senat",
+   "sujet": "FR",
+   "emplacement": "texte",
+   "role": "fait",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "le-club-des-juristes",
+   "sujet": "FR",
+   "emplacement": "texte",
+   "role": "fait",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "public-senat",
+   "sujet": "FR",
+   "emplacement": "texte",
+   "role": "analyse",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "investir",
+   "sujet": "FR",
+   "emplacement": "texte",
+   "role": "opinion",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "al-jazeera",
+   "sujet": "Monde",
+   "emplacement": "pour-aller-plus-loin",
+   "role": "fait",
+   "url": "https://www.aljazeera.com/news/2026/12/21/israel-no-longer-gets-a-blank-cheque-eisenkot-to-meet-trump-in-florida",
+   "titre": "Israel no longer gets a blank cheque: Eisenkot to meet Trump in Florida",
+   "date_source": "2026-12-21"
+  },
+  {
+   "source_id": "jns",
+   "sujet": "Monde",
+   "emplacement": "pour-aller-plus-loin",
+   "role": "fait",
+   "url": "https://www.jns.org/news/u-s-news/looks-like-a-nice-man-to-me-plenty-tough-too-trump-says-of-eisenkot-at-mar-a-lago",
+   "titre": "Looks like a nice man to me, plenty tough too, Trump says of Eisenkot at Mar-a-Lago",
+   "date_source": "2026-12-22"
+  },
+  {
+   "source_id": "times-of-israel",
+   "sujet": "Monde",
+   "emplacement": "pour-aller-plus-loin",
+   "role": "fait",
+   "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-trump-wrap-up-private-meeting-as-top-aides-join/",
+   "titre": "Eisenkot, Trump wrap up private meeting as top aides join",
+   "date_source": "2026-12-22"
+  },
+  {
+   "source_id": "jns",
+   "sujet": "Monde",
+   "emplacement": "texte",
+   "role": "fait",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "al-jazeera",
+   "sujet": "Monde",
+   "emplacement": "texte",
+   "role": "analyse",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "arab-news",
+   "sujet": "Monde",
+   "emplacement": "texte",
+   "role": "fait",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "boston-globe",
+   "sujet": "Monde",
+   "emplacement": "texte",
+   "role": "analyse",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "jewish-insider",
+   "sujet": "Monde",
+   "emplacement": "texte",
+   "role": "fait",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  }
+ ]
+}
