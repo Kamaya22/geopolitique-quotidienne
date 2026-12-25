@@ -1,0 +1,151 @@
+{
+ "date": "2026-12-25",
+ "sujet_fr": "Sabotages russes : la France se prépare à des attaques « plus violentes »",
+ "sujet_monde": "Serbie : l'explosion de Prva Iskra et la piste du GRU",
+ "citations": [
+  {
+   "source_id": "le-grand-continent",
+   "sujet": "FR",
+   "emplacement": "pour-aller-plus-loin",
+   "role": "analyse",
+   "url": "https://legrandcontinent.eu/fr/2026/12/18/les-sabotages-dinfrastructures-clefs-se-multiplient-en-europe/",
+   "titre": "Les sabotages d'infrastructures clefs se multiplient en Europe",
+   "date_source": "2026-12-18"
+  },
+  {
+   "source_id": "le-temps",
+   "sujet": "FR",
+   "emplacement": "pour-aller-plus-loin",
+   "role": "opinion",
+   "url": "https://www.letemps.ch/monde/france/les-entreprises-francaises-sont-elles-vraiment-menacees-par-des-actions-violentes-russes-comme-le-dit-la-patronne-du-renseignement",
+   "titre": "Les entreprises françaises sont-elles vraiment menacées par des actions violentes russes comme le dit la patronne du renseignement ?",
+   "date_source": null
+  },
+  {
+   "source_id": "france24",
+   "sujet": "FR",
+   "emplacement": "pour-aller-plus-loin",
+   "role": "fait",
+   "url": "https://www.france24.com/en/live-news/20260918-macron-warns-of-russian-hybrid-threat-after-meeting-presidential-hopefuls",
+   "titre": "Macron warns of Russian 'hybrid' threat after meeting presidential hopefuls",
+   "date_source": "2026-09-18"
+  },
+  {
+   "source_id": "le-grand-continent",
+   "sujet": "FR",
+   "emplacement": "texte",
+   "role": "analyse",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "le-temps",
+   "sujet": "FR",
+   "emplacement": "texte",
+   "role": "opinion",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "csis",
+   "sujet": "FR",
+   "emplacement": "texte",
+   "role": "analyse",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "csis",
+   "sujet": "Monde",
+   "emplacement": "pour-aller-plus-loin",
+   "role": "opinion",
+   "url": "https://www.csis.org/analysis/after-prva-iskra-explosion-west-should-confront-russia",
+   "titre": "After the Prva Iskra Explosion, the West Should Confront Russia",
+   "date_source": null
+  },
+  {
+   "source_id": "intellinews",
+   "sujet": "Monde",
+   "emplacement": "pour-aller-plus-loin",
+   "role": "analyse",
+   "url": "https://www.intellinews.com/serbias-prva-iskra-whodunnit-us-blames-russias-gru-but-belgrade-has-found-no-evidence-of-sabotage/",
+   "titre": "Serbia's Prva Iskra whodunnit: US blames Russia's GRU, but Belgrade has found no evidence of sabotage",
+   "date_source": null
+  },
+  {
+   "source_id": "ap",
+   "sujet": "Monde",
+   "emplacement": "pour-aller-plus-loin",
+   "role": "fait",
+   "url": "https://www.opb.org/article/2026/12/23/russian-sabotage-suspected-to-be-behind-deadly-blasts-at-serbian-explosives-plant-ap-sources-say/",
+   "titre": "Russian sabotage suspected to be behind deadly blasts at Serbian explosives plant, AP sources say",
+   "date_source": "2026-12-23"
+  },
+  {
+   "source_id": "new-york-times",
+   "sujet": "Monde",
+   "emplacement": "texte",
+   "role": "fait",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "new-york-times",
+   "sujet": "Monde",
+   "emplacement": "texte",
+   "role": "fait",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "kyiv-independent",
+   "sujet": "Monde",
+   "emplacement": "texte",
+   "role": "fait",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "financial-times",
+   "sujet": "Monde",
+   "emplacement": "texte",
+   "role": "fait",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "ap",
+   "sujet": "Monde",
+   "emplacement": "texte",
+   "role": "fait",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "intellinews",
+   "sujet": "Monde",
+   "emplacement": "texte",
+   "role": "analyse",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "csis",
+   "sujet": "Monde",
+   "emplacement": "texte",
+   "role": "opinion",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  }
+ ]
+}

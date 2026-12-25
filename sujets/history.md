@@ -194,3 +194,4 @@ Une ligne par édition, ajoutée automatiquement par l'agent :
 - 2026-12-22 — FR : Budget 2027 : les Sages face à la rétroactivité fiscale | Monde : Ukraine : Witkoff et Kushner aspirés dans l'« architecture de sécurité européenne »
 - 2026-12-23 — FR : Après la FINUL : Macron plaide pour une « nouvelle mission multinationale » au Liban | Monde : Yémen : la guerre saoudo-houthie entre dans son sixième mois
 - 2026-12-24 — FR : Budget 2027 : toutes les oppositions devant les Sages, et le RN en ombre portée | Monde : Israël–États-Unis : Eisenkot face à Trump, la fin du « chèque en blanc » ?
+- 2026-12-25 — FR : Sabotages russes : la France se prépare à des attaques « plus violentes » | Monde : Serbie : l'explosion de Prva Iskra et la piste du GRU
