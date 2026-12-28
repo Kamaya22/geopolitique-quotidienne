@@ -1,0 +1,187 @@
+{
+ "date": "2026-12-28",
+ "sujet_fr": "Dissuasion avancée : le cadre franco-belge et ses limites",
+ "sujet_monde": "Irak : Kataib Hezbollah, du drone sur le Koweït à l'ordre de « stand down »",
+ "citations": [
+  {
+   "source_id": "elysee",
+   "sujet": "FR",
+   "emplacement": "pour-aller-plus-loin",
+   "role": "fait",
+   "url": "https://www.elysee.fr/emmanuel-macron/2026/12/16/declaration-conjointe-sur-le-renforcement-de-la-cooperation-franco-belge-en-matiere-de-dissuasion-avancee",
+   "titre": "Déclaration conjointe sur le renforcement de la coopération franco-belge en matière de dissuasion avancée",
+   "date_source": "2026-12-16"
+  },
+  {
+   "source_id": "zone-militaire",
+   "sujet": "FR",
+   "emplacement": "pour-aller-plus-loin",
+   "role": "analyse",
+   "url": "https://www.opex360.com/2026/12/18/la-france-et-la-belgique-ont-etabli-un-cadre-de-cooperation-bilaterale-pour-la-dissuasion-nucleaire-avancee/",
+   "titre": "La France et la Belgique ont établi un « cadre de coopération bilatérale » pour la dissuasion nucléaire avancée",
+   "date_source": "2026-12-18"
+  },
+  {
+   "source_id": "euronews",
+   "sujet": "FR",
+   "emplacement": "pour-aller-plus-loin",
+   "role": "fait",
+   "url": "https://fr.euronews.com/2026/12/03/dissuasion-avancee-emmanuel-macron-recoit-la-premiere-ministre-danoise-mette-frederiksen",
+   "titre": "Paris et Copenhague annoncent le renforcement de leur coopération en matière de dissuasion nucléaire",
+   "date_source": "2026-12-03"
+  },
+  {
+   "source_id": "elysee",
+   "sujet": "FR",
+   "emplacement": "texte",
+   "role": "fait",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "zone-militaire",
+   "sujet": "FR",
+   "emplacement": "texte",
+   "role": "analyse",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "zone-militaire",
+   "sujet": "FR",
+   "emplacement": "texte",
+   "role": "analyse",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "la-libre",
+   "sujet": "FR",
+   "emplacement": "texte",
+   "role": "fait",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "euronews",
+   "sujet": "FR",
+   "emplacement": "texte",
+   "role": "fait",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "the-national",
+   "sujet": "Monde",
+   "emplacement": "pour-aller-plus-loin",
+   "role": "fait",
+   "url": "https://www.thenationalnews.com/news/mena/2026/12/27/kataib-hezbollah-orders-fighters-to-stand-down-as-mediation-efforts-under-way-after-us-embassy-threat/",
+   "titre": "Kataib Hezbollah orders fighters to stand down as mediation efforts under way after US embassy threat",
+   "date_source": "2026-12-27"
+  },
+  {
+   "source_id": "al-jazeera",
+   "sujet": "Monde",
+   "emplacement": "pour-aller-plus-loin",
+   "role": "fait",
+   "url": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq",
+   "titre": "Explosions rock former Kataib Hezbollah stronghold in Iraq",
+   "date_source": "2026-12-24"
+  },
+  {
+   "source_id": "iran-international",
+   "sujet": "Monde",
+   "emplacement": "pour-aller-plus-loin",
+   "role": "fait",
+   "url": "https://www.iranintl.com/en/liveblog/202612223424",
+   "titre": "Tehran says no serious ceasefire talks underway with US",
+   "date_source": "2026-12-22"
+  },
+  {
+   "source_id": "reuters",
+   "sujet": "Monde",
+   "emplacement": "texte",
+   "role": "fait",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "reuters",
+   "sujet": "Monde",
+   "emplacement": "texte",
+   "role": "fait",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "ap",
+   "sujet": "Monde",
+   "emplacement": "texte",
+   "role": "fait",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "the-national",
+   "sujet": "Monde",
+   "emplacement": "texte",
+   "role": "fait",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "the-national",
+   "sujet": "Monde",
+   "emplacement": "texte",
+   "role": "fait",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "al-jazeera",
+   "sujet": "Monde",
+   "emplacement": "texte",
+   "role": "fait",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "al-jazeera",
+   "sujet": "Monde",
+   "emplacement": "texte",
+   "role": "analyse",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "iran-international",
+   "sujet": "Monde",
+   "emplacement": "texte",
+   "role": "fait",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "haaretz",
+   "sujet": "Monde",
+   "emplacement": "texte",
+   "role": "analyse",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  }
+ ]
+}
