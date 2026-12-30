@@ -1,0 +1,142 @@
+{
+ "date": "2026-12-30",
+ "sujet_fr": "Frappes américaines sur Cuba : la France entre « droit international » et retenue",
+ "sujet_monde": "Cuba : la frappe préventive de Trump sur La Havane et l'ordre américain dans l'hémisphère",
+ "citations": [
+  {
+   "source_id": "franceinfo",
+   "sujet": "FR",
+   "emplacement": "pour-aller-plus-loin",
+   "role": "fait",
+   "url": "https://www.franceinfo.fr/monde/cuba/il-est-urgent-que-la-france-et-ses-allies-europeens-se-desolidarisent-apres-les-frappes-americaines-sur-cuba-les-condamnations-unanimes-des-candidats-a-la-presidentielle_8346893.html",
+   "titre": "« Il est urgent que la France et ses alliés européens se désolidarisent » : les condamnations unanimes des candidats à la présidentielle",
+   "date_source": "2026-12-29"
+  },
+  {
+   "source_id": "la1ere",
+   "sujet": "FR",
+   "emplacement": "pour-aller-plus-loin",
+   "role": "fait",
+   "url": "https://la1ere.franceinfo.fr/frappes-americaines-sur-cuba-les-elus-ultramarins-appellent-a-la-desescalade-1771580.html",
+   "titre": "Frappes américaines sur Cuba : les élus ultramarins appellent à la désescalade",
+   "date_source": "2026-12-29"
+  },
+  {
+   "source_id": "arab-news",
+   "sujet": "FR",
+   "emplacement": "pour-aller-plus-loin",
+   "role": "fait",
+   "url": "https://www.arabnews.fr/france/cuba-macron-d%C3%A9plore-une-action-en-violation-du-droit-international-3001023",
+   "titre": "Cuba : Macron déplore une action « en violation du droit international »",
+   "date_source": "2026-12-28"
+  },
+  {
+   "source_id": "arab-news",
+   "sujet": "FR",
+   "emplacement": "texte",
+   "role": "fait",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "franceinfo",
+   "sujet": "FR",
+   "emplacement": "texte",
+   "role": "opinion",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "la1ere",
+   "sujet": "FR",
+   "emplacement": "texte",
+   "role": "fait",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "rts",
+   "sujet": "Monde",
+   "emplacement": "texte",
+   "role": "fait",
+   "url": "https://www.rts.ch/info/monde/2026/minute-par-minute/29460160.html",
+   "titre": "Cuba : « La loi du plus fort » ne doit pas l'emporter, exhorte le chef de l'ONU",
+   "date_source": "2026-12-29"
+  },
+  {
+   "source_id": "boursorama",
+   "sujet": "Monde",
+   "emplacement": "texte",
+   "role": "fait",
+   "url": "https://www.boursorama.com/actualite-economique/actualites/cuba-les-acteurs-du-secteur-petrolier-sceptiques-face-a-la-menace-invoquee-par-donald-trump-2e97e95ad856cd56a935e29d66217c9e",
+   "titre": "Cuba : les acteurs du secteur pétrolier sceptiques face à la menace invoquée par Donald Trump",
+   "date_source": "2026-12-29"
+  },
+  {
+   "source_id": "cbs-news",
+   "sujet": "Monde",
+   "emplacement": "pour-aller-plus-loin",
+   "role": "fait",
+   "url": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/",
+   "titre": "World leaders denounce U.S. airstrikes on Cuba despite Trump claims of \"new and deadly threat\"",
+   "date_source": "2026-12-28"
+  },
+  {
+   "source_id": "seattle-times",
+   "sujet": "Monde",
+   "emplacement": "pour-aller-plus-loin",
+   "role": "analyse",
+   "url": "https://www.seattletimes.com/nation-world/u-s-strike-on-cuba-draws-swift-rebukes-from-lawmakers/",
+   "titre": "U.S. strike on Cuba draws bipartisan skepticism in Congress",
+   "date_source": "2026-12-28"
+  },
+  {
+   "source_id": "factcheck-org",
+   "sujet": "Monde",
+   "emplacement": "pour-aller-plus-loin",
+   "role": "analyse",
+   "url": "https://www.factcheck.org/2026/12/did-trump-need-congressional-authorization-for-military-strike-on-cuba/",
+   "titre": "Did Trump Need Congressional Authorization for Military Strike on Cuba?",
+   "date_source": "2026-12"
+  },
+  {
+   "source_id": "dawn",
+   "sujet": "Monde",
+   "emplacement": "pour-aller-plus-loin",
+   "role": "fait",
+   "url": "https://www.dawn.com/news/2054364",
+   "titre": "'Entirely unprovoked, threat to peace': World outraged by US strikes on Cuban capital",
+   "date_source": "2026-12-28"
+  },
+  {
+   "source_id": "fox-news",
+   "sujet": "Monde",
+   "emplacement": "texte",
+   "role": "opinion",
+   "url": null,
+   "titre": "Trump's Cuba strikes spark constitutional debate over Article II war powers",
+   "date_source": "2026-12"
+  },
+  {
+   "source_id": "seattle-times",
+   "sujet": "Monde",
+   "emplacement": "texte",
+   "role": "fait",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "cbs-news",
+   "sujet": "Monde",
+   "emplacement": "texte",
+   "role": "fait",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  }
+ ]
+}

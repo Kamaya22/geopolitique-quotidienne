@@ -196,3 +196,4 @@ Une ligne par édition, ajoutée automatiquement par l'agent :
 - 2026-12-24 — FR : Budget 2027 : toutes les oppositions devant les Sages, et le RN en ombre portée | Monde : Israël–États-Unis : Eisenkot face à Trump, la fin du « chèque en blanc » ?
 - 2026-12-25 — FR : Sabotages russes : la France se prépare à des attaques « plus violentes » | Monde : Serbie : l'explosion de Prva Iskra et la piste du GRU
 - 2026-12-28 — FR : Dissuasion avancée : le cadre franco-belge et ses limites | Monde : Irak : Kataib Hezbollah, du drone sur le Koweït à l'ordre de « stand down »
+- 2026-12-30 — FR : Frappes américaines sur Cuba : la France entre « droit international » et retenue | Monde : Cuba : la frappe préventive de Trump sur La Havane et l'ordre américain dans l'hémisphère
