@@ -1,0 +1,160 @@
+{
+ "date": "2026-12-31",
+ "sujet_fr": "Budget 2027 : les Sages valident l'essentiel, le dernier mot du 49.3",
+ "sujet_monde": "Cuba à l'ONU : la « légitime défense préventive » devant un Conseil de sécurité paralysé",
+ "citations": [
+  {
+   "source_id": "ouest-france",
+   "sujet": "FR",
+   "emplacement": "pour-aller-plus-loin",
+   "role": "fait",
+   "url": "https://www.ouest-france.fr/economie/budget-collectivites-etat/budget-2027-le-conseil-constitutionnel-se-prononce-ce-mercredi-apres-onze-recours-9cdfaf6e-0427-11f2-9efb-48a3d252f214",
+   "titre": "Budget 2027 : le Conseil constitutionnel se prononce ce mercredi, après onze recours",
+   "date_source": "2026-12-30"
+  },
+  {
+   "source_id": "public-senat",
+   "sujet": "FR",
+   "emplacement": "pour-aller-plus-loin",
+   "role": "analyse",
+   "url": "https://www.publicsenat.fr/actualites/politique/budget-2027-les-mesures-que-les-senateurs-sappretent-a-contester-devant-le-conseil-constitutionnel",
+   "titre": "Budget 2027 : les mesures que les sénateurs s'apprêtent à contester devant le Conseil constitutionnel",
+   "date_source": "2026-12"
+  },
+  {
+   "source_id": "lcp",
+   "sujet": "FR",
+   "emplacement": "pour-aller-plus-loin",
+   "role": "fait",
+   "url": "https://lcp.fr/actualites/budget-2027-sebastien-lecornu-declenche-les-deux-derniers-493-de-la-sequence-budgetaire",
+   "titre": "Budget 2027 : Sébastien Lecornu déclenche les deux derniers 49.3 de la séquence budgétaire",
+   "date_source": "2026-12-16"
+  },
+  {
+   "source_id": "ouest-france",
+   "sujet": "FR",
+   "emplacement": "texte",
+   "role": "fait",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "lcp",
+   "sujet": "FR",
+   "emplacement": "texte",
+   "role": "fait",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "touteleurope",
+   "sujet": "FR",
+   "emplacement": "texte",
+   "role": "fait",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "le-temps",
+   "sujet": "FR",
+   "emplacement": "texte",
+   "role": "analyse",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "public-senat",
+   "sujet": "FR",
+   "emplacement": "texte",
+   "role": "fait",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "conseil-constitutionnel",
+   "sujet": "FR",
+   "emplacement": "texte",
+   "role": "fait",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "lcp",
+   "sujet": "FR",
+   "emplacement": "texte",
+   "role": "fait",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "al-jazeera",
+   "sujet": "Monde",
+   "emplacement": "pour-aller-plus-loin",
+   "role": "fait",
+   "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law",
+   "titre": "UN Security Council members spar over US strike on Cuba, international law",
+   "date_source": "2026-12-29"
+  },
+  {
+   "source_id": "npr",
+   "sujet": "Monde",
+   "emplacement": "pour-aller-plus-loin",
+   "role": "fait",
+   "url": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
+   "titre": "U.S. defends Cuba strikes during U.N. Security Council emergency meeting",
+   "date_source": "2026-12-29"
+  },
+  {
+   "source_id": "security-council-report",
+   "sujet": "Monde",
+   "emplacement": "pour-aller-plus-loin",
+   "role": "analyse",
+   "url": "https://www.securitycouncilreport.org/whatsinblue/2026/12/emergency-meeting-on-us-strikes-in-cuba.php",
+   "titre": "Emergency Meeting on US Military Strike in Cuba",
+   "date_source": "2026-12"
+  },
+  {
+   "source_id": "la-libre",
+   "sujet": "Monde",
+   "emplacement": "pour-aller-plus-loin",
+   "role": "fait",
+   "url": "https://www.lalibre.be/international/amerique/2026/12/28/les-frappes-americaines-font-lobjet-dune-reprobation-unanime-ou-presque-53KRKNLT6JD4NPB3HP5L3DR3F4/",
+   "titre": "Les frappes américaines font l'objet d'une réprobation unanime, ou presque",
+   "date_source": "2026-12-28"
+  },
+  {
+   "source_id": "al-jazeera",
+   "sujet": "Monde",
+   "emplacement": "texte",
+   "role": "fait",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "npr",
+   "sujet": "Monde",
+   "emplacement": "texte",
+   "role": "fait",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "la-libre",
+   "sujet": "Monde",
+   "emplacement": "texte",
+   "role": "fait",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  }
+ ]
+}
