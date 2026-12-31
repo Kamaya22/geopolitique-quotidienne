@@ -1,12 +1,12 @@
 # Statistiques des sources citées
 
-*Fichier généré automatiquement par `tools/build_stats.py` — ne pas éditer à la main. Dernière génération : 2026-12-30 05:11 UTC.*
+*Fichier généré automatiquement par `tools/build_stats.py` — ne pas éditer à la main. Dernière génération : 2026-12-31 05:11 UTC.*
 
 ## Résumé
 
-- **Période couverte** : 2026-06-12 → 2026-12-30
-- **Éditions analysées** : 194
-- **Citations totales** : 3901
+- **Période couverte** : 2026-06-12 → 2026-12-31
+- **Éditions analysées** : 195
+- **Citations totales** : 3918
 - **Sources distinctes citées** : 359
 - **Pays distincts** : 42
 - **Orientations distinctes** : 10
@@ -60,17 +60,17 @@
 
 | Valeur | Citations | Part | |
 |---|---:|---:|---|
-| France | 1878 | 48.1 % | ██████████ |
-| États-Unis | 802 | 20.6 % | ████ |
-| International | 443 | 11.4 % | ██ |
-| Qatar | 214 | 5.5 % | █ |
+| France | 1887 | 48.2 % | ██████████ |
+| États-Unis | 804 | 20.5 % | ████ |
+| International | 444 | 11.3 % | ██ |
+| Qatar | 216 | 5.5 % | █ |
 | Royaume-Uni | 151 | 3.9 % | █ |
-| Israël | 84 | 2.2 % |  |
+| Israël | 84 | 2.1 % |  |
 | Ukraine | 43 | 1.1 % |  |
 | Hong Kong | 23 | 0.6 % |  |
+| Belgique | 22 | 0.6 % |  |
+| Suisse | 20 | 0.5 % |  |
 | Canada | 20 | 0.5 % |  |
-| Belgique | 20 | 0.5 % |  |
-| Suisse | 19 | 0.5 % |  |
 | Chine | 18 | 0.5 % |  |
 | Émirats arabes unis | 17 | 0.4 % |  |
 | Suède | 16 | 0.4 % |  |
@@ -107,11 +107,11 @@
 
 | Valeur | Citations | Part | |
 |---|---:|---:|---|
-| centre | 1279 | 32.8 % | ███████ |
-| factuel | 808 | 20.7 % | ████ |
-| independant | 720 | 18.5 % | ████ |
-| gauche | 307 | 7.9 % | ██ |
-| centre-gauche | 193 | 4.9 % | █ |
+| centre | 1288 | 32.9 % | ███████ |
+| factuel | 813 | 20.8 % | ████ |
+| independant | 721 | 18.4 % | ████ |
+| gauche | 307 | 7.8 % | ██ |
+| centre-gauche | 195 | 5.0 % | █ |
 | a-verifier | 169 | 4.3 % | █ |
 | droite | 149 | 3.8 % | █ |
 | centre-droit | 121 | 3.1 % | █ |
@@ -122,19 +122,19 @@
 
 | Valeur | Citations | Part | |
 |---|---:|---:|---|
-| presse | 1899 | 48.7 % | ██████████ |
-| think-tank | 1086 | 27.8 % | ██████ |
-| institution | 604 | 15.5 % | ███ |
+| presse | 1913 | 48.8 % | ██████████ |
+| think-tank | 1086 | 27.7 % | ██████ |
+| institution | 606 | 15.5 % | ███ |
 | agence | 147 | 3.8 % | █ |
-| revue | 133 | 3.4 % | █ |
+| revue | 134 | 3.4 % | █ |
 | media-etat | 32 | 0.8 % |  |
 
 ### Par sujet (France / Monde)
 
 | Valeur | Citations | Part | |
 |---|---:|---:|---|
-| FR | 1996 | 51.2 % | ██████████ |
-| Monde | 1888 | 48.4 % | ██████████ |
+| FR | 2006 | 51.2 % | ██████████ |
+| Monde | 1895 | 48.4 % | ██████████ |
 | monde | 10 | 0.3 % |  |
 | fr | 7 | 0.2 % |  |
 
@@ -142,17 +142,17 @@
 
 | Valeur | Citations | Part | |
 |---|---:|---:|---|
-| texte | 2744 | 70.3 % | ██████████████ |
-| pour-aller-plus-loin | 1146 | 29.4 % | ██████ |
+| texte | 2754 | 70.3 % | ██████████████ |
+| pour-aller-plus-loin | 1153 | 29.4 % | ██████ |
 | perspective | 11 | 0.3 % |  |
 
 ### Par rôle (fait / analyse / opinion)
 
 | Valeur | Citations | Part | |
 |---|---:|---:|---|
-| fait | 1677 | 43.0 % | █████████ |
-| analyse | 1647 | 42.2 % | ████████ |
-| opinion | 560 | 14.4 % | ███ |
+| fait | 1691 | 43.2 % | █████████ |
+| analyse | 1650 | 42.1 % | ████████ |
+| opinion | 560 | 14.3 % | ███ |
 | Analyse juridique des enjeux probatoires du procès en appel : notion de décideur, standard de preuve, comparaison avec le dossier Le Pen | 1 | 0.0 % |  |
 | Chronologie du système incriminé et des décisions de justice successives dans l'affaire MoDem | 1 | 0.0 % |  |
 | Éclairage politique sur les craintes du camp centriste face au précédent du verdict Le Pen | 1 | 0.0 % |  |
@@ -175,21 +175,21 @@
 
 | Source | Citations | Part |
 |---|---:|---:|
-| Al Jazeera | 213 | 5.5 % |
+| Al Jazeera | 215 | 5.5 % |
 | IFRI — Institut français des relations internationales | 133 | 3.4 % |
 | France 24 | 122 | 3.1 % |
 | Libération | 122 | 3.1 % |
 | Le Figaro | 120 | 3.1 % |
 | Euronews | 96 | 2.5 % |
-| Franceinfo (France Télévisions / Radio France) | 88 | 2.3 % |
+| Franceinfo (France Télévisions / Radio France) | 88 | 2.2 % |
 | Agence France-Presse (AFP) | 82 | 2.1 % |
-| Public Sénat | 74 | 1.9 % |
+| Public Sénat | 76 | 1.9 % |
 | Institut Montaigne | 73 | 1.9 % |
 | Franceinfo | 65 | 1.7 % |
 | Fondation Jean-Jaurès | 57 | 1.5 % |
+| LCP — La Chaîne Parlementaire | 54 | 1.4 % |
 | ECFR — European Council on Foreign Relations | 53 | 1.4 % |
 | Reuters | 51 | 1.3 % |
-| LCP — La Chaîne Parlementaire | 51 | 1.3 % |
 
 ## Évolution mensuelle
 
@@ -201,4 +201,4 @@
 | 2026-09 | 30 | 604 | 28 | 10 |
 | 2026-10 | 31 | 619 | 24 | 10 |
 | 2026-11 | 30 | 648 | 27 | 10 |
-| 2026-12 | 26 | 491 | 23 | 10 |
+| 2026-12 | 27 | 508 | 23 | 10 |
