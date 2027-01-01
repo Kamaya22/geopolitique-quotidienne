@@ -1,0 +1,14 @@
+{
+ "date": "2027-01-01",
+ "sujet_fr": "Les derniers vœux de Macron : un bilan à quatre mois de la présidentielle",
+ "sujet_monde": "Ukraine : l'appel Trump–Poutine et le pari d'Abou Dhabi",
+ "citations": [
+  {"source_id":"franceinfo","sujet":"FR","emplacement":"pour-aller-plus-loin","role":"fait","url":"https://www.franceinfo.fr/politique/emmanuel-macron/direct-il-sera-dans-l-action-suivez-les-derniers-v-ux-du-nouvel-an-d-emmanuel-macron_8351732.html","titre":"REPLAY. \"En dix ans, nous avons changé de monde\" : revivez les derniers vœux du Nouvel An d'Emmanuel Macron","date_source":"2026-12-31"},
+  {"source_id":"franceinfo","sujet":"FR","emplacement":"pour-aller-plus-loin","role":"analyse","url":"https://www.franceinfo.fr/politique/emmanuel-macron/entre-petites-phrases-et-polemiques-retour-sur-les-neuf-derniers-v-ux-aux-francais-d-emmanuel-macron_8351069.html","titre":"Entre petites phrases et polémiques, retour sur les neuf derniers vœux aux Français d'Emmanuel Macron","date_source":"2026-12"},
+  {"source_id":"franceinfo","sujet":"FR","emplacement":"texte","role":"fait","url":null,"titre":null,"date_source":null},
+  {"source_id":"isw","sujet":"Monde","emplacement":"pour-aller-plus-loin","role":"analyse","url":"https://www.kyivpost.com/post/94260","titre":"ISW Russian Offensive Campaign Assessment, December 30, 2026","date_source":"2026-12-30"},
+  {"source_id":"isw","sujet":"Monde","emplacement":"texte","role":"analyse","url":null,"titre":null,"date_source":null},
+  {"source_id":"kyivpost","sujet":"Monde","emplacement":"texte","role":"fait","url":null,"titre":null,"date_source":null},
+  {"source_id":"bloomberg","sujet":"Monde","emplacement":"pour-aller-plus-loin","role":"fait","url":"https://www.bloomberg.com/news/articles/2026-12-30/russia-touts-new-round-of-peace-talks-with-kyiv-after-trump-call","titre":"Russia, Ukraine May Hold Peace Talks in Abu Dhabi After Trump–Putin Call","date_source":"2026-12-30"}
+ ]
+}
