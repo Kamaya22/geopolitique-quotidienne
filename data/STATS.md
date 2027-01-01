@@ -1,12 +1,12 @@
 # Statistiques des sources citées
 
-*Fichier généré automatiquement par `tools/build_stats.py` — ne pas éditer à la main. Dernière génération : 2026-12-31 05:11 UTC.*
+*Fichier généré automatiquement par `tools/build_stats.py` — ne pas éditer à la main. Dernière génération : 2027-01-01 05:11 UTC.*
 
 ## Résumé
 
-- **Période couverte** : 2026-06-12 → 2026-12-31
-- **Éditions analysées** : 195
-- **Citations totales** : 3918
+- **Période couverte** : 2026-06-12 → 2027-01-01
+- **Éditions analysées** : 196
+- **Citations totales** : 3925
 - **Sources distinctes citées** : 359
 - **Pays distincts** : 42
 - **Orientations distinctes** : 10
@@ -60,13 +60,13 @@
 
 | Valeur | Citations | Part | |
 |---|---:|---:|---|
-| France | 1887 | 48.2 % | ██████████ |
-| États-Unis | 804 | 20.5 % | ████ |
+| France | 1890 | 48.2 % | ██████████ |
+| États-Unis | 807 | 20.6 % | ████ |
 | International | 444 | 11.3 % | ██ |
 | Qatar | 216 | 5.5 % | █ |
-| Royaume-Uni | 151 | 3.9 % | █ |
+| Royaume-Uni | 151 | 3.8 % | █ |
 | Israël | 84 | 2.1 % |  |
-| Ukraine | 43 | 1.1 % |  |
+| Ukraine | 44 | 1.1 % |  |
 | Hong Kong | 23 | 0.6 % |  |
 | Belgique | 22 | 0.6 % |  |
 | Suisse | 20 | 0.5 % |  |
@@ -107,9 +107,9 @@
 
 | Valeur | Citations | Part | |
 |---|---:|---:|---|
-| centre | 1288 | 32.9 % | ███████ |
-| factuel | 813 | 20.8 % | ████ |
-| independant | 721 | 18.4 % | ████ |
+| centre | 1293 | 32.9 % | ███████ |
+| factuel | 813 | 20.7 % | ████ |
+| independant | 723 | 18.4 % | ████ |
 | gauche | 307 | 7.8 % | ██ |
 | centre-gauche | 195 | 5.0 % | █ |
 | a-verifier | 169 | 4.3 % | █ |
@@ -122,10 +122,10 @@
 
 | Valeur | Citations | Part | |
 |---|---:|---:|---|
-| presse | 1913 | 48.8 % | ██████████ |
-| think-tank | 1086 | 27.7 % | ██████ |
-| institution | 606 | 15.5 % | ███ |
-| agence | 147 | 3.8 % | █ |
+| presse | 1918 | 48.9 % | ██████████ |
+| think-tank | 1088 | 27.7 % | ██████ |
+| institution | 606 | 15.4 % | ███ |
+| agence | 147 | 3.7 % | █ |
 | revue | 134 | 3.4 % | █ |
 | media-etat | 32 | 0.8 % |  |
 
@@ -133,8 +133,8 @@
 
 | Valeur | Citations | Part | |
 |---|---:|---:|---|
-| FR | 2006 | 51.2 % | ██████████ |
-| Monde | 1895 | 48.4 % | ██████████ |
+| FR | 2009 | 51.2 % | ██████████ |
+| Monde | 1899 | 48.4 % | ██████████ |
 | monde | 10 | 0.3 % |  |
 | fr | 7 | 0.2 % |  |
 
@@ -142,16 +142,16 @@
 
 | Valeur | Citations | Part | |
 |---|---:|---:|---|
-| texte | 2754 | 70.3 % | ██████████████ |
-| pour-aller-plus-loin | 1153 | 29.4 % | ██████ |
+| texte | 2757 | 70.2 % | ██████████████ |
+| pour-aller-plus-loin | 1157 | 29.5 % | ██████ |
 | perspective | 11 | 0.3 % |  |
 
 ### Par rôle (fait / analyse / opinion)
 
 | Valeur | Citations | Part | |
 |---|---:|---:|---|
-| fait | 1691 | 43.2 % | █████████ |
-| analyse | 1650 | 42.1 % | ████████ |
+| fait | 1695 | 43.2 % | █████████ |
+| analyse | 1653 | 42.1 % | ████████ |
 | opinion | 560 | 14.3 % | ███ |
 | Analyse juridique des enjeux probatoires du procès en appel : notion de décideur, standard de preuve, comparaison avec le dossier Le Pen | 1 | 0.0 % |  |
 | Chronologie du système incriminé et des décisions de justice successives dans l'affaire MoDem | 1 | 0.0 % |  |
@@ -180,8 +180,8 @@
 | France 24 | 122 | 3.1 % |
 | Libération | 122 | 3.1 % |
 | Le Figaro | 120 | 3.1 % |
-| Euronews | 96 | 2.5 % |
-| Franceinfo (France Télévisions / Radio France) | 88 | 2.2 % |
+| Euronews | 96 | 2.4 % |
+| Franceinfo (France Télévisions / Radio France) | 91 | 2.3 % |
 | Agence France-Presse (AFP) | 82 | 2.1 % |
 | Public Sénat | 76 | 1.9 % |
 | Institut Montaigne | 73 | 1.9 % |
@@ -202,3 +202,4 @@
 | 2026-10 | 31 | 619 | 24 | 10 |
 | 2026-11 | 30 | 648 | 27 | 10 |
 | 2026-12 | 27 | 508 | 23 | 10 |
+| 2027-01 | 1 | 7 | 3 | 2 |
