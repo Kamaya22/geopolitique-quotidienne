@@ -1,12 +1,12 @@
 # Statistiques des sources citées
 
-*Fichier généré automatiquement par `tools/build_stats.py` — ne pas éditer à la main. Dernière génération : 2027-01-01 05:11 UTC.*
+*Fichier généré automatiquement par `tools/build_stats.py` — ne pas éditer à la main. Dernière génération : 2027-01-02 05:11 UTC.*
 
 ## Résumé
 
-- **Période couverte** : 2026-06-12 → 2027-01-01
-- **Éditions analysées** : 196
-- **Citations totales** : 3925
+- **Période couverte** : 2026-06-12 → 2027-01-02
+- **Éditions analysées** : 197
+- **Citations totales** : 3938
 - **Sources distinctes citées** : 359
 - **Pays distincts** : 42
 - **Orientations distinctes** : 10
@@ -60,9 +60,9 @@
 
 | Valeur | Citations | Part | |
 |---|---:|---:|---|
-| France | 1890 | 48.2 % | ██████████ |
-| États-Unis | 807 | 20.6 % | ████ |
-| International | 444 | 11.3 % | ██ |
+| France | 1897 | 48.2 % | ██████████ |
+| États-Unis | 809 | 20.5 % | ████ |
+| International | 448 | 11.4 % | ██ |
 | Qatar | 216 | 5.5 % | █ |
 | Royaume-Uni | 151 | 3.8 % | █ |
 | Israël | 84 | 2.1 % |  |
@@ -107,14 +107,14 @@
 
 | Valeur | Citations | Part | |
 |---|---:|---:|---|
-| centre | 1293 | 32.9 % | ███████ |
-| factuel | 813 | 20.7 % | ████ |
-| independant | 723 | 18.4 % | ████ |
+| centre | 1296 | 32.9 % | ███████ |
+| factuel | 817 | 20.7 % | ████ |
+| independant | 727 | 18.5 % | ████ |
 | gauche | 307 | 7.8 % | ██ |
 | centre-gauche | 195 | 5.0 % | █ |
 | a-verifier | 169 | 4.3 % | █ |
 | droite | 149 | 3.8 % | █ |
-| centre-droit | 121 | 3.1 % | █ |
+| centre-droit | 123 | 3.1 % | █ |
 | droite-liberale | 82 | 2.1 % |  |
 | liberal | 73 | 1.9 % |  |
 
@@ -122,19 +122,19 @@
 
 | Valeur | Citations | Part | |
 |---|---:|---:|---|
-| presse | 1918 | 48.9 % | ██████████ |
-| think-tank | 1088 | 27.7 % | ██████ |
-| institution | 606 | 15.4 % | ███ |
+| presse | 1923 | 48.8 % | ██████████ |
+| think-tank | 1090 | 27.7 % | ██████ |
+| institution | 610 | 15.5 % | ███ |
 | agence | 147 | 3.7 % | █ |
-| revue | 134 | 3.4 % | █ |
+| revue | 136 | 3.5 % | █ |
 | media-etat | 32 | 0.8 % |  |
 
 ### Par sujet (France / Monde)
 
 | Valeur | Citations | Part | |
 |---|---:|---:|---|
-| FR | 2009 | 51.2 % | ██████████ |
-| Monde | 1899 | 48.4 % | ██████████ |
+| FR | 2015 | 51.2 % | ██████████ |
+| Monde | 1906 | 48.4 % | ██████████ |
 | monde | 10 | 0.3 % |  |
 | fr | 7 | 0.2 % |  |
 
@@ -142,17 +142,17 @@
 
 | Valeur | Citations | Part | |
 |---|---:|---:|---|
-| texte | 2757 | 70.2 % | ██████████████ |
-| pour-aller-plus-loin | 1157 | 29.5 % | ██████ |
+| texte | 2763 | 70.2 % | ██████████████ |
+| pour-aller-plus-loin | 1164 | 29.6 % | ██████ |
 | perspective | 11 | 0.3 % |  |
 
 ### Par rôle (fait / analyse / opinion)
 
 | Valeur | Citations | Part | |
 |---|---:|---:|---|
-| fait | 1695 | 43.2 % | █████████ |
-| analyse | 1653 | 42.1 % | ████████ |
-| opinion | 560 | 14.3 % | ███ |
+| fait | 1704 | 43.3 % | █████████ |
+| analyse | 1657 | 42.1 % | ████████ |
+| opinion | 560 | 14.2 % | ███ |
 | Analyse juridique des enjeux probatoires du procès en appel : notion de décideur, standard de preuve, comparaison avec le dossier Le Pen | 1 | 0.0 % |  |
 | Chronologie du système incriminé et des décisions de justice successives dans l'affaire MoDem | 1 | 0.0 % |  |
 | Éclairage politique sur les craintes du camp centriste face au précédent du verdict Le Pen | 1 | 0.0 % |  |
@@ -179,16 +179,16 @@
 | IFRI — Institut français des relations internationales | 133 | 3.4 % |
 | France 24 | 122 | 3.1 % |
 | Libération | 122 | 3.1 % |
-| Le Figaro | 120 | 3.1 % |
+| Le Figaro | 120 | 3.0 % |
 | Euronews | 96 | 2.4 % |
-| Franceinfo (France Télévisions / Radio France) | 91 | 2.3 % |
+| Franceinfo (France Télévisions / Radio France) | 92 | 2.3 % |
 | Agence France-Presse (AFP) | 82 | 2.1 % |
 | Public Sénat | 76 | 1.9 % |
 | Institut Montaigne | 73 | 1.9 % |
 | Franceinfo | 65 | 1.7 % |
-| Fondation Jean-Jaurès | 57 | 1.5 % |
+| Fondation Jean-Jaurès | 57 | 1.4 % |
 | LCP — La Chaîne Parlementaire | 54 | 1.4 % |
-| ECFR — European Council on Foreign Relations | 53 | 1.4 % |
+| ECFR — European Council on Foreign Relations | 53 | 1.3 % |
 | Reuters | 51 | 1.3 % |
 
 ## Évolution mensuelle
@@ -202,4 +202,4 @@
 | 2026-10 | 31 | 619 | 24 | 10 |
 | 2026-11 | 30 | 648 | 27 | 10 |
 | 2026-12 | 27 | 508 | 23 | 10 |
-| 2027-01 | 1 | 7 | 3 | 2 |
+| 2027-01 | 2 | 20 | 4 | 4 |
