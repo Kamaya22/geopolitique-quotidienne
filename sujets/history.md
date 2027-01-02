@@ -199,3 +199,4 @@ Une ligne par édition, ajoutée automatiquement par l'agent :
 - 2026-12-30 — FR : Frappes américaines sur Cuba : la France entre « droit international » et retenue | Monde : Cuba : la frappe préventive de Trump sur La Havane et l'ordre américain dans l'hémisphère
 - 2026-12-31 — FR : Budget 2027 : les Sages valident l'essentiel, le dernier mot du 49.3 | Monde : Cuba à l'ONU : la « légitime défense préventive » devant un Conseil de sécurité paralysé
 - 2027-01-01 — FR : Les derniers vœux de Macron : un bilan à quatre mois de la présidentielle | Monde : Ukraine : l'appel Trump–Poutine et le pari d'Abou Dhabi
+- 2027-01-02 — FR : Aide à mourir : le premier décret et la mise en route du contrôle | Monde : ONU : une secrétaire générale par intérim faute de successeur à Guterres

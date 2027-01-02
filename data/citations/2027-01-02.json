@@ -1,0 +1,124 @@
+{
+ "date": "2027-01-02",
+ "sujet_fr": "Aide à mourir : le premier décret et la mise en route du contrôle",
+ "sujet_monde": "ONU : une secrétaire générale par intérim faute de successeur à Guterres",
+ "citations": [
+  {
+   "source_id": "ouest-france",
+   "sujet": "FR",
+   "emplacement": "pour-aller-plus-loin",
+   "role": "fait",
+   "url": "https://www.ouest-france.fr/societe/fin-de-vie/loi-sur-laide-a-mourir-un-premier-decret-publie-le-30-decembre-determine-qui-siegera-a-la-commission-de-controle-des-procedures-22e78f24-0396-11f2-9efb-48a3d252f214",
+   "titre": "Loi sur l'aide à mourir : un premier décret publié le 30 décembre détermine qui siégera à la commission de contrôle des procédures",
+   "date_source": "2026-12-30"
+  },
+  {
+   "source_id": "ouest-france",
+   "sujet": "FR",
+   "emplacement": "texte",
+   "role": "fait",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "europe1",
+   "sujet": "FR",
+   "emplacement": "pour-aller-plus-loin",
+   "role": "fait",
+   "url": "https://www.europe1.fr/societe/aide-a-mourir-le-decret-creant-une-commission-de-controle-paru-au-journal-officiel-1266739",
+   "titre": "Aide à mourir : le décret créant une commission de contrôle paru au Journal officiel",
+   "date_source": "2026-12-31"
+  },
+  {
+   "source_id": "europe1",
+   "sujet": "FR",
+   "emplacement": "texte",
+   "role": "fait",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "conseil-constitutionnel",
+   "sujet": "FR",
+   "emplacement": "pour-aller-plus-loin",
+   "role": "fait",
+   "url": "https://www.conseil-constitutionnel.fr/decision/2026/2026910DC.htm",
+   "titre": "Décision n° 2026-910 DC du 14 août 2026",
+   "date_source": "2026-08-14"
+  },
+  {
+   "source_id": "conseil-constitutionnel",
+   "sujet": "FR",
+   "emplacement": "texte",
+   "role": "fait",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "un-news",
+   "sujet": "Monde",
+   "emplacement": "pour-aller-plus-loin",
+   "role": "fait",
+   "url": "https://news.un.org/fr/story/2026/12/1160050",
+   "titre": "Le Conseil de sécurité recommande la nomination de Catherine Pollard au poste de Secrétaire générale par intérim de l'ONU",
+   "date_source": "2026-12"
+  },
+  {
+   "source_id": "franceinfo",
+   "sujet": "Monde",
+   "emplacement": "pour-aller-plus-loin",
+   "role": "fait",
+   "url": "https://www.franceinfo.fr/monde/onu/la-diplomate-guyanienne-catherine-pollard-nommee-secretaire-generale-de-l-onu-par-interim_8342042.html",
+   "titre": "La diplomate guyanienne Catherine Pollard nommée secrétaire générale de l'ONU par intérim",
+   "date_source": "2026-12"
+  },
+  {
+   "source_id": "security-council-report",
+   "sujet": "Monde",
+   "emplacement": "pour-aller-plus-loin",
+   "role": "analyse",
+   "url": "https://www.securitycouncilreport.org/whatsinblue/2026/12/eleventh-security-council-straw-poll-on-un-secretary-general-candidates.php",
+   "titre": "Eleventh Security Council Straw Poll on UN Secretary-General Candidates",
+   "date_source": "2026-12"
+  },
+  {
+   "source_id": "security-council-report",
+   "sujet": "Monde",
+   "emplacement": "texte",
+   "role": "analyse",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "stimson-center",
+   "sujet": "Monde",
+   "emplacement": "pour-aller-plus-loin",
+   "role": "analyse",
+   "url": "https://www.stimson.org/2026/un-secretary-general-selection-update-three-plausible-scenarios/",
+   "titre": "UN Secretary-General Selection: Update & Three Plausible Scenarios",
+   "date_source": "2026"
+  },
+  {
+   "source_id": "stimson-center",
+   "sujet": "Monde",
+   "emplacement": "texte",
+   "role": "analyse",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  },
+  {
+   "source_id": "onu",
+   "sujet": "Monde",
+   "emplacement": "texte",
+   "role": "fait",
+   "url": null,
+   "titre": null,
+   "date_source": null
+  }
+ ]
+}
